@@ -1,5 +1,5 @@
 {
-  "export_date": "2026-11-27T09:41:21.282Z",
+  "export_date": "2026-12-04T10:50:43.371Z",
   "words": [
     {
       "word": "collate",
@@ -1698,14 +1698,15 @@
       "title": "EZTAX: Review lại logic xử lý AUTHEN",
       "description": "",
       "priority": "medium",
-      "status": "pending",
+      "status": "completed",
       "dueDate": "2026-11-02",
       "reminderAt": "",
       "reminderNotified": false,
       "tags": [
         "General"
       ],
-      "createdAt": "2026-11-02T02:20:04.073Z"
+      "createdAt": "2026-11-02T02:20:04.073Z",
+      "completedAt": "2026-12-04T10:50:43.348Z"
     },
     {
       "id": "1fabc4c0-1cc3-4bcf-bc27-9981f4616652",
@@ -2027,14 +2028,15 @@
       "title": "tạo pipeline trên azure cho iforecast",
       "description": "",
       "priority": "medium",
-      "status": "pending",
+      "status": "completed",
       "dueDate": "2026-11-04",
       "reminderAt": "",
       "reminderNotified": false,
       "tags": [
         "General"
       ],
-      "createdAt": "2026-11-04T01:33:26.697Z"
+      "createdAt": "2026-11-04T01:33:26.697Z",
+      "completedAt": "2026-11-27T09:41:22.833Z"
     },
     {
       "id": "ff7fd300-73a7-4e49-81c2-983b76f210ec",
