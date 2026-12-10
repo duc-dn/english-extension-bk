@@ -1,5 +1,5 @@
 {
-  "export_date": "2026-12-04T10:50:43.371Z",
+  "export_date": "2026-12-10T01:22:14.138Z",
   "words": [
     {
       "word": "collate",
@@ -1950,18 +1950,33 @@
       "completedAt": "2026-11-27T09:41:21.260Z"
     },
     {
+      "id": "bf4dd89a-ce04-43bd-87ea-52e9ce8fc927",
+      "title": "schedule lại lịch thi aws",
+      "description": "",
+      "priority": "medium",
+      "status": "pending",
+      "dueDate": "2026-12-10",
+      "reminderAt": "",
+      "reminderNotified": false,
+      "tags": [
+        "General"
+      ],
+      "createdAt": "2026-12-10T01:22:14.106Z"
+    },
+    {
       "id": "cfffc4e5-4b41-4cec-a98b-85b66805b20b",
       "title": "Deep dive Spark, DuckDB, Iceberg",
       "description": "",
       "priority": "medium",
-      "status": "pending",
+      "status": "completed",
       "dueDate": "2026-12-23",
       "reminderAt": "",
       "reminderNotified": false,
       "tags": [
         "General"
       ],
-      "createdAt": "2026-10-23T01:37:43.829Z"
+      "createdAt": "2026-10-23T01:37:43.829Z",
+      "completedAt": "2026-12-04T10:50:46.136Z"
     },
     {
       "id": "d8e31765-fe2d-4c81-8994-95e12c006ffd",
@@ -2043,14 +2058,15 @@
       "title": "Rà soát các bảng c360 move sang Datalake",
       "description": "",
       "priority": "medium",
-      "status": "pending",
+      "status": "completed",
       "dueDate": "2026-10-30",
       "reminderAt": "",
       "reminderNotified": false,
       "tags": [
         "General"
       ],
-      "createdAt": "2026-10-30T03:30:39.780Z"
+      "createdAt": "2026-10-30T03:30:39.780Z",
+      "completedAt": "2026-12-04T10:50:45.470Z"
     }
   ]
 }
