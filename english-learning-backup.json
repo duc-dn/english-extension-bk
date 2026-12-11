@@ -1,5 +1,5 @@
 {
-  "export_date": "2026-12-11T01:45:21.605Z",
+  "export_date": "2026-12-11T01:52:48.269Z",
   "words": [
     {
       "word": "collate",
@@ -1976,20 +1976,6 @@
       ],
       "createdAt": "2026-11-20T10:57:20.730Z",
       "completedAt": "2026-11-27T09:41:21.260Z"
-    },
-    {
-      "id": "bf4dd89a-ce04-43bd-87ea-52e9ce8fc927",
-      "title": "schedule lại lịch thi aws",
-      "description": "",
-      "priority": "medium",
-      "status": "pending",
-      "dueDate": "2026-12-10",
-      "reminderAt": "",
-      "reminderNotified": false,
-      "tags": [
-        "General"
-      ],
-      "createdAt": "2026-12-10T01:22:14.106Z"
     },
     {
       "id": "cfffc4e5-4b41-4cec-a98b-85b66805b20b",
