@@ -1,5 +1,5 @@
 {
-  "export_date": "2026-12-11T01:54:05.140Z",
+  "export_date": "2026-12-11T01:54:13.532Z",
   "words": [
     {
       "word": "collate",
@@ -1902,6 +1902,20 @@
       ],
       "createdAt": "2026-10-16T01:48:15.687Z",
       "completedAt": "2026-10-16T08:54:12.884Z"
+    },
+    {
+      "id": "9d5f5169-367e-4f07-91a2-78b442c9fa72",
+      "title": "Xử lý các task bên eztax",
+      "description": "",
+      "priority": "medium",
+      "status": "pending",
+      "dueDate": "2026-12-11",
+      "reminderAt": "",
+      "reminderNotified": false,
+      "tags": [
+        "General"
+      ],
+      "createdAt": "2026-12-11T01:54:13.506Z"
     },
     {
       "id": "a1cacd3d-29a1-4d58-a99e-cbd5a50ec96b",
