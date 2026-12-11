@@ -1,5 +1,5 @@
 {
-  "export_date": "2026-12-11T01:53:46.088Z",
+  "export_date": "2026-12-11T01:54:05.140Z",
   "words": [
     {
       "word": "collate",
@@ -1976,6 +1976,20 @@
       ],
       "createdAt": "2026-11-20T10:57:20.730Z",
       "completedAt": "2026-11-27T09:41:21.260Z"
+    },
+    {
+      "id": "bc7a088d-ee47-4980-acac-57517355a5bc",
+      "title": "Ôn thi google cloud data engineer",
+      "description": "",
+      "priority": "medium",
+      "status": "pending",
+      "dueDate": "2026-12-11",
+      "reminderAt": "",
+      "reminderNotified": false,
+      "tags": [
+        "General"
+      ],
+      "createdAt": "2026-12-11T01:54:05.108Z"
     },
     {
       "id": "bdbf8141-3de8-4941-bd1b-73f2e1e9fec5",
