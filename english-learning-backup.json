@@ -1,5 +1,5 @@
 {
-  "export_date": "2026-12-10T01:22:14.138Z",
+  "export_date": "2026-12-11T01:43:08.780Z",
   "words": [
     {
       "word": "collate",
@@ -1782,6 +1782,20 @@
       ],
       "createdAt": "2026-11-20T14:50:22.698Z",
       "completedAt": "2026-11-27T09:41:19.432Z"
+    },
+    {
+      "id": "521b8ee7-ac17-445b-aede-364c7c815409",
+      "title": "PR000258 - Google Cloud Certified - Professional Data Engineer - English (ENU)",
+      "description": "",
+      "priority": "medium",
+      "status": "pending",
+      "dueDate": "2027-01-28",
+      "reminderAt": "",
+      "reminderNotified": false,
+      "tags": [
+        "General"
+      ],
+      "createdAt": "2026-12-11T01:43:08.742Z"
     },
     {
       "id": "5f992dbc-a735-434a-ab20-24ce6246f708",
