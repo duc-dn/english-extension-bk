@@ -1,5 +1,5 @@
 {
-  "export_date": "2026-12-16T16:36:13.613Z",
+  "export_date": "2026-12-16T16:36:48.551Z",
   "words": [
     {
       "id": "05721551-aaba-4e21-9764-7eb7b74af9a0",
@@ -670,8 +670,8 @@
       ],
       "created_at": "2026-10-20T15:13:47.729Z",
       "review_level": 0,
-      "next_review": "2026-12-16T16:46:13.556Z",
-      "wrong_count": 1,
+      "next_review": "2026-12-16T16:46:14.356Z",
+      "wrong_count": 4,
       "status": "learning",
       "description": "",
       "contextSentence": "You want to prevent the fusion optimization used by Dataflow so that incorrectly performed optimizations are avoided.",
@@ -862,8 +862,8 @@
       ],
       "created_at": "2026-10-15T16:24:21.950Z",
       "review_level": 0,
-      "next_review": "2026-10-17T11:18:31.351Z",
-      "wrong_count": 2,
+      "next_review": "2026-12-16T16:46:48.548Z",
+      "wrong_count": 4,
       "status": "learning",
       "description": "",
       "contextSentence": "Projects are further multiplied to accommodate different stages of deployments and target audiences.",
