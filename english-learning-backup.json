@@ -1,5 +1,5 @@
 {
-  "export_date": "2026-12-16T16:36:48.551Z",
+  "export_date": "2026-12-16T16:43:33.095Z",
   "words": [
     {
       "id": "05721551-aaba-4e21-9764-7eb7b74af9a0",
@@ -862,8 +862,8 @@
       ],
       "created_at": "2026-10-15T16:24:21.950Z",
       "review_level": 0,
-      "next_review": "2026-12-16T16:46:48.548Z",
-      "wrong_count": 4,
+      "next_review": "2026-12-16T16:46:48.944Z",
+      "wrong_count": 5,
       "status": "learning",
       "description": "",
       "contextSentence": "Projects are further multiplied to accommodate different stages of deployments and target audiences.",
@@ -2116,7 +2116,7 @@
       "id": "f25f9086-75aa-42b2-83e7-9a266a51d619",
       "title": "Tắt smartir",
       "description": "",
-      "status": "pending",
+      "status": "completed",
       "priority": "medium",
       "dueDate": "2026-12-11",
       "reminderAt": "",
@@ -2124,7 +2124,8 @@
       "tags": [
         "General"
       ],
-      "createdAt": "2026-12-11T02:24:00.781Z"
+      "createdAt": "2026-12-11T02:24:00.781Z",
+      "completedAt": "2026-12-16T16:43:33.036Z"
     },
     {
       "id": "fc159546-a032-4838-8ab5-dee5987dfdf3",
