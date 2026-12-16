@@ -1,982 +1,1011 @@
 {
-  "export_date": "2026-12-11T02:24:00.819Z",
+  "export_date": "2026-12-16T16:36:13.613Z",
   "words": [
     {
+      "id": "05721551-aaba-4e21-9764-7eb7b74af9a0",
       "word": "collate",
       "phonetic": "/kəˈleɪt/",
       "meaning": "tập hợp, thu thập và sắp xếp (các sự kiện đặt giá) lại với nhau",
       "example": "You want to collate those bid events into a single location in real time to determine which user bid first.",
-      "contextSentence": "You want to collate those bid events into a single location in real time to determine which user bid first.",
-      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "05721551-aaba-4e21-9764-7eb7b74af9a0",
+      "created_at": "2026-10-28T02:03:23.756Z",
       "review_level": 0,
       "next_review": "2026-10-28T02:03:23.756Z",
-      "created_at": "2026-10-28T02:03:23.756Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "You want to collate those bid events into a single location in real time to determine which user bid first.",
+      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "0a064ffc-a9a6-4d95-ad3e-4215c1ec7107",
       "word": "idempotent",
       "phonetic": "/ˌaɪdəmˈpoʊtənt/",
       "meaning": "có tính bất biến khi lặp lại, lũy đẳng",
-      "description": "adj - thuộc tính của thao tác mà khi thực hiện nhiều lần vẫn cho cùng kết quả",
       "example": "We designed the write operation to be idempotent so that retries wouldn't create duplicate records.",
       "tags": [
         "reliability",
         "data-engineering",
         "distributed-systems"
       ],
-      "contextSentence": "We designed the write operation to be idempotent so that retries wouldn't create duplicate records.",
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "id": "0a064ffc-a9a6-4d95-ad3e-4215c1ec7107",
+      "created_at": "2026-10-15T15:02:57.363Z",
       "review_level": 0,
       "next_review": "2026-10-15T15:02:57.363Z",
-      "created_at": "2026-10-15T15:02:57.363Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "adj - thuộc tính của thao tác mà khi thực hiện nhiều lần vẫn cho cùng kết quả",
+      "contextSentence": "We designed the write operation to be idempotent so that retries wouldn't create duplicate records.",
+      "sourceUrl": "",
+      "sourceTitle": ""
     },
     {
+      "id": "0ea34b85-0b81-4eb4-8e72-146c650f940d",
       "word": "preemptibles",
       "phonetic": "/prɪˈɛmptɪbəlz/",
       "meaning": "máy ảo có thể bị thu hồi (trong ngữ cảnh Google Cloud/Dataproc: các VM 'preemptible' — giá rẻ hơn nhưng có thể bị hệ thống thu hồi/tắt bất cứ lúc nào để nhường tài nguyên; dùng để tiết kiệm chi phí)",
       "example": "You need to keep in mind that your organization is very cost-sensitive, so you'd like to continue using Dataproc on preemptibles (with 2 non-preemptible workers only) for this workload.",
-      "contextSentence": "You need to keep in mind that your organization is very cost-sensitive, so you'd like to continue using Dataproc on preemptibles (with 2 non-preemptible workers only) for this workload.",
-      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "0ea34b85-0b81-4eb4-8e72-146c650f940d",
+      "created_at": "2026-10-20T15:24:06.688Z",
       "review_level": 0,
       "next_review": "2026-10-20T15:24:06.688Z",
-      "created_at": "2026-10-20T15:24:06.688Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "You need to keep in mind that your organization is very cost-sensitive, so you'd like to continue using Dataproc on preemptibles (with 2 non-preemptible workers only) for this workload.",
+      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "1591a115-5e52-4ba0-93d5-e2d415107d77",
       "word": "ephemeral",
       "phonetic": "/ɪˈfemərəl/",
       "meaning": "tạm thời, ngắn hạn (chỉ tồn tại trong thời gian ngắn)",
       "example": "Lifting the Spark/Hive jobs to Dataproc and replacing HDFS with Cloud Storage is achievable in 2 months and lets you use ephemeral, right-sized clusters for cost savings; modernizing to Dataflow/BigQuery can follow later.",
-      "contextSentence": "Lifting the Spark/Hive jobs to Dataproc and replacing HDFS with Cloud Storage is achievable in 2 months and lets you use ephemeral, right-sized clusters for cost savings; modernizing to Dataflow/BigQuery can follow later.",
-      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "1591a115-5e52-4ba0-93d5-e2d415107d77",
+      "created_at": "2026-10-21T16:16:29.987Z",
       "review_level": 0,
       "next_review": "2026-10-21T16:16:29.987Z",
-      "created_at": "2026-10-21T16:16:29.987Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "Lifting the Spark/Hive jobs to Dataproc and replacing HDFS with Cloud Storage is achievable in 2 months and lets you use ephemeral, right-sized clusters for cost savings; modernizing to Dataflow/BigQuery can follow later.",
+      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "170248f6-d67e-47b3-ae80-e7a12dcb5d1f",
       "word": "schema evolution",
       "phonetic": "/ˈskiːmə ˌiːvəˈluːʃn/",
       "meaning": "sự tiến hóa lược đồ dữ liệu",
-      "description": "noun - quá trình thay đổi cấu trúc dữ liệu theo thời gian mà không phá vỡ hệ thống",
       "example": "Our data lake supports schema evolution, allowing analysts to add new columns without rewriting historical data.",
       "tags": [
         "data-modeling",
         "data-engineering",
         "governance"
       ],
-      "contextSentence": "Our data lake supports schema evolution, allowing analysts to add new columns without rewriting historical data.",
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "id": "170248f6-d67e-47b3-ae80-e7a12dcb5d1f",
+      "created_at": "2026-10-15T15:02:57.363Z",
       "review_level": 0,
       "next_review": "2026-10-15T15:02:57.363Z",
-      "created_at": "2026-10-15T15:02:57.363Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "noun - quá trình thay đổi cấu trúc dữ liệu theo thời gian mà không phá vỡ hệ thống",
+      "contextSentence": "Our data lake supports schema evolution, allowing analysts to add new columns without rewriting historical data.",
+      "sourceUrl": "",
+      "sourceTitle": ""
     },
     {
+      "id": "19b8fdac-0030-4874-915d-08bd3b1a8387",
       "word": "intent",
       "phonetic": "/ɪnˈtent/",
       "meaning": "ý định, mục đích",
       "example": "You have reviewed old chat logs and tagged each conversation for intent based on each customer's stated intention for contacting customer service.",
-      "contextSentence": "You have reviewed old chat logs and tagged each conversation for intent based on each customer's stated intention for contacting customer service.",
-      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "19b8fdac-0030-4874-915d-08bd3b1a8387",
+      "created_at": "2026-10-18T08:46:10.181Z",
       "review_level": 0,
       "next_review": "2026-10-18T08:46:10.181Z",
-      "created_at": "2026-10-18T08:46:10.181Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "You have reviewed old chat logs and tagged each conversation for intent based on each customer's stated intention for contacting customer service.",
+      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "1bc1b9b2-55c5-4845-8fd7-97312a0ad470",
       "word": "regression",
       "phonetic": "/rɪˈɡreʃ.ən/",
       "meaning": "hồi quy (phương pháp học có giám sát dự đoán một giá trị số liên tục)",
       "example": "Predicting a continuous numeric value (a stock price) is a regression problem, so a regressor is needed; a classifier predicts discrete classes, and unsupervised/clustering methods do not use labels.",
-      "contextSentence": "Predicting a continuous numeric value (a stock price) is a regression problem, so a regressor is needed; a classifier predicts discrete classes, and unsupervised/clustering methods do not use labels.",
-      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "1bc1b9b2-55c5-4845-8fd7-97312a0ad470",
+      "created_at": "2026-10-22T15:55:49.039Z",
       "review_level": 0,
       "next_review": "2026-10-22T15:55:49.039Z",
-      "created_at": "2026-10-22T15:55:49.039Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "Predicting a continuous numeric value (a stock price) is a regression problem, so a regressor is needed; a classifier predicts discrete classes, and unsupervised/clustering methods do not use labels.",
+      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "1d21fc1c-7e5f-4709-9d48-015113c60b86",
       "word": "convolutional layers",
       "phonetic": "",
       "meaning": "Các lớp tích chập",
       "example": "Which two of these statements about convolutional layers are true?",
-      "contextSentence": "Which two of these statements about convolutional layers are true?",
-      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "1d21fc1c-7e5f-4709-9d48-015113c60b86",
+      "created_at": "2026-10-22T16:16:11.390Z",
       "review_level": 0,
       "next_review": "2026-10-22T16:16:11.390Z",
-      "created_at": "2026-10-22T16:16:11.390Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "Which two of these statements about convolutional layers are true?",
+      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "2b46b682-4a18-4d8a-9c35-19852ec20a72",
       "word": "reservation",
       "phonetic": "/ˌrez.ərˈveɪ.ʃən/",
       "meaning": "đặt trước (dung lượng/slot cố định)",
       "example": "A fixed slot reservation with a baseline and no autoscaling gives a predictable monthly cost that can be billed back.",
-      "contextSentence": "A fixed slot reservation with a baseline and no autoscaling gives a predictable monthly cost that can be billed back.",
-      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "2b46b682-4a18-4d8a-9c35-19852ec20a72",
+      "created_at": "2026-10-28T15:58:27.028Z",
       "review_level": 0,
       "next_review": "2026-10-28T15:58:27.028Z",
-      "created_at": "2026-10-28T15:58:27.028Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "A fixed slot reservation with a baseline and no autoscaling gives a predictable monthly cost that can be billed back.",
+      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "2f6c3fb4-3a48-4640-ae04-73161e241767",
       "word": "egress",
       "phonetic": "/ˈiːɡres/",
       "meaning": "Lưu lượng dữ liệu ra (egress traffic) – chi phí truyền dữ liệu ra khỏi hệ thống/mạng, thường gặp trong dịch vụ đám mây (cloud egress fees)",
       "example": "Chi phí egress cao hơn một chút.",
-      "contextSentence": "Chi phí egress cao hơn một chút.",
-      "sourceUrl": "https://github.com/duc-dn/certificate-dumps/blob/main/GCP-PDE/08_Google_Cloud_Networking_VPC_Guide.md",
-      "sourceTitle": "certificate-dumps/GCP-PDE/08_Google_Cloud_Networking_VPC_Guide.md at main · duc-dn/certificate-dumps",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "2f6c3fb4-3a48-4640-ae04-73161e241767",
+      "created_at": "2026-10-22T15:23:04.099Z",
       "review_level": 0,
       "next_review": "2026-10-22T15:23:04.099Z",
-      "created_at": "2026-10-22T15:23:04.099Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "Chi phí egress cao hơn một chút.",
+      "sourceUrl": "https://github.com/duc-dn/certificate-dumps/blob/main/GCP-PDE/08_Google_Cloud_Networking_VPC_Guide.md",
+      "sourceTitle": "certificate-dumps/GCP-PDE/08_Google_Cloud_Networking_VPC_Guide.md at main · duc-dn/certificate-dumps"
     },
     {
+      "id": "3c57813b-30eb-4214-89ea-77fbb39c2f94",
       "word": "exchange",
       "phonetic": "/ɪksˈtʃeɪndʒ/",
       "meaning": "Trao đổi dữ liệu (thuật ngữ chuyên ngành trong xử lý dữ liệu phân tán/Spark: pha trao đổi dữ liệu giữa các node, còn gọi là shuffle exchange)",
       "example": ": giữ mặc định Spark SQL; exchange groupBy dùng",
-      "contextSentence": ": giữ mặc định Spark SQL; exchange groupBy dùng",
-      "sourceUrl": "https://chatgpt.com/c/6ade1b18-f248-83ec-91cb-51f6957ec4d2",
-      "sourceTitle": "Ôn tập Spark phỏng vấn",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "3c57813b-30eb-4214-89ea-77fbb39c2f94",
+      "created_at": "2026-10-25T16:49:40.076Z",
       "review_level": 0,
       "next_review": "2026-10-25T16:49:40.076Z",
-      "created_at": "2026-10-25T16:49:40.076Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": ": giữ mặc định Spark SQL; exchange groupBy dùng",
+      "sourceUrl": "https://chatgpt.com/c/6ade1b18-f248-83ec-91cb-51f6957ec4d2",
+      "sourceTitle": "Ôn tập Spark phỏng vấn"
     },
     {
+      "id": "3f32bdd5-c6d5-4683-bdea-ede0dc24b58b",
       "word": "principles",
       "phonetic": "/ˈprɪnsəpəlz/",
       "meaning": "nguyên tắc (thiết kế lược đồ cơ sở dữ liệu)",
       "example": "What are the main principles to take into consideration for the schema design?",
-      "contextSentence": "What are the main principles to take into consideration for the schema design?",
-      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "3f32bdd5-c6d5-4683-bdea-ede0dc24b58b",
+      "created_at": "2026-10-25T08:50:40.793Z",
       "review_level": 0,
       "next_review": "2026-10-25T08:50:40.793Z",
-      "created_at": "2026-10-25T08:50:40.793Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "What are the main principles to take into consideration for the schema design?",
+      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "469e5175-1b0b-4994-8dd3-dba56803ee86",
       "word": "decommissioning",
       "phonetic": "/ˌdiːkəˈmɪʃənɪŋ/",
       "meaning": "sự ngừng hoạt động và tháo dỡ (máy móc, hệ thống, cơ sở)",
       "example": "You are migrating your data warehouse to Google Cloud and decommissioning your on-premises data center.",
-      "contextSentence": "You are migrating your data warehouse to Google Cloud and decommissioning your on-premises data center.",
-      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "469e5175-1b0b-4994-8dd3-dba56803ee86",
+      "created_at": "2026-10-18T04:39:38.026Z",
       "review_level": 0,
       "next_review": "2026-10-18T04:39:38.026Z",
-      "created_at": "2026-10-18T04:39:38.026Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "You are migrating your data warehouse to Google Cloud and decommissioning your on-premises data center.",
+      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "4def784f-e5bd-42bf-a97f-51419a4954be",
       "word": "eventual consistency",
       "phonetic": "/ɪˈventʃuəl kənˈsɪstənsi/",
       "meaning": "nhất quán sau cùng",
-      "description": "noun - mô hình nhất quán trong đó dữ liệu sẽ đồng bộ sau một khoảng thời gian",
       "example": "In our distributed store, we accept eventual consistency to achieve higher availability across regions.",
       "tags": [
         "distributed-systems",
         "consistency",
         "data-engineering"
       ],
-      "contextSentence": "In our distributed store, we accept eventual consistency to achieve higher availability across regions.",
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "id": "4def784f-e5bd-42bf-a97f-51419a4954be",
+      "created_at": "2026-10-15T15:02:57.363Z",
       "review_level": 0,
       "next_review": "2026-10-17T15:48:20.357Z",
-      "created_at": "2026-10-15T15:02:57.363Z",
       "wrong_count": 1,
-      "status": "learning"
+      "status": "learning",
+      "description": "noun - mô hình nhất quán trong đó dữ liệu sẽ đồng bộ sau một khoảng thời gian",
+      "contextSentence": "In our distributed store, we accept eventual consistency to achieve higher availability across regions.",
+      "sourceUrl": "",
+      "sourceTitle": ""
     },
     {
+      "id": "53e43e73-26b3-4fc3-bed7-48af9b599df6",
       "word": "insufficient",
       "phonetic": "/ˌɪnsəˈfɪʃənt/",
       "meaning": "không đủ",
       "example": "You can no longer run the reports, because they either take too long or they encounter errors with insufficient compute resources.",
-      "contextSentence": "You can no longer run the reports, because they either take too long or they encounter errors with insufficient compute resources.",
-      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "53e43e73-26b3-4fc3-bed7-48af9b599df6",
+      "created_at": "2026-10-24T14:04:30.942Z",
       "review_level": 0,
       "next_review": "2026-10-28T15:08:45.362Z",
-      "created_at": "2026-10-24T14:04:30.942Z",
       "wrong_count": 1,
-      "status": "learning"
+      "status": "learning",
+      "description": "",
+      "contextSentence": "You can no longer run the reports, because they either take too long or they encounter errors with insufficient compute resources.",
+      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "584bd8b5-a7c9-4366-9576-851d4ff9c969",
       "word": "intermediary data",
       "phonetic": "",
       "meaning": "dữ liệu trung gian",
       "example": "Allocate sufficient memory to the Hadoop cluster, so that the intermediary data of that particular Hadoop job can be held in memory",
-      "contextSentence": "Allocate sufficient memory to the Hadoop cluster, so that the intermediary data of that particular Hadoop job can be held in memory",
-      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "584bd8b5-a7c9-4366-9576-851d4ff9c969",
+      "created_at": "2026-10-19T15:46:33.253Z",
       "review_level": 0,
       "next_review": "2026-10-19T15:46:33.253Z",
-      "created_at": "2026-10-19T15:46:33.253Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "Allocate sufficient memory to the Hadoop cluster, so that the intermediary data of that particular Hadoop job can be held in memory",
+      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "5f878aaa-6be1-4ab9-97b3-5ca45dfde73a",
       "word": "Your solution should comply with the following requirements",
       "phonetic": "",
       "meaning": "Giải pháp của bạn phải tuân thủ các yêu cầu sau",
       "example": "Your solution should comply with the following requirements: (1) Each department should have access only to their data.",
-      "contextSentence": "Your solution should comply with the following requirements: (1) Each department should have access only to their data.",
-      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "5f878aaa-6be1-4ab9-97b3-5ca45dfde73a",
+      "created_at": "2026-10-19T15:55:00.201Z",
       "review_level": 0,
       "next_review": "2026-10-19T15:55:00.201Z",
-      "created_at": "2026-10-19T15:55:00.201Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "Your solution should comply with the following requirements: (1) Each department should have access only to their data.",
+      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "7049c884-1b4e-4ae4-a7fa-5984e9cdfa8d",
       "word": "omitted",
       "phonetic": "/əˈmɪtɪd/",
       "meaning": "bị bỏ sót, bị bỏ qua (không được thực hiện)",
       "example": "Then you discover that a sensor calibration step has been omitted.",
-      "contextSentence": "Then you discover that a sensor calibration step has been omitted.",
-      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "7049c884-1b4e-4ae4-a7fa-5984e9cdfa8d",
+      "created_at": "2026-10-28T02:09:39.162Z",
       "review_level": 0,
       "next_review": "2026-10-28T02:09:39.162Z",
-      "created_at": "2026-10-28T02:09:39.162Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "Then you discover that a sensor calibration step has been omitted.",
+      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "75e9878e-3fb9-4f36-a732-a100d4118817",
       "word": "on behalf of",
       "phonetic": "",
       "meaning": "thay mặt người dùng",
       "example": "A service account that has dataset access, with the application using its private key, lets the application query BigQuery on behalf of users without each user authenticating or being given dataset access.",
-      "contextSentence": "A service account that has dataset access, with the application using its private key, lets the application query BigQuery on behalf of users without each user authenticating or being given dataset access.",
-      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "75e9878e-3fb9-4f36-a732-a100d4118817",
+      "created_at": "2026-10-27T16:30:43.396Z",
       "review_level": 0,
       "next_review": "2026-10-27T16:30:43.396Z",
-      "created_at": "2026-10-27T16:30:43.396Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "A service account that has dataset access, with the application using its private key, lets the application query BigQuery on behalf of users without each user authenticating or being given dataset access.",
+      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "793d7c06-9343-46ef-b51c-e8a763230d8c",
       "word": "rollout",
       "phonetic": "/ˈroʊlaʊt/",
       "meaning": "sự triển khai, ra mắt (sản phẩm/dịch vụ)",
       "example": "Chuyển một phần traffic sang model mới để kiểm tra trước khi rollout",
-      "contextSentence": "Chuyển một phần traffic sang model mới để kiểm tra trước khi rollout",
-      "sourceUrl": "https://chatgpt.com/c/6ad3ac6c-9c14-83ec-afd2-878c39fd1088",
-      "sourceTitle": "KServe nổi bật gì",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "793d7c06-9343-46ef-b51c-e8a763230d8c",
+      "created_at": "2026-10-17T17:14:46.490Z",
       "review_level": 0,
       "next_review": "2026-10-17T17:14:46.490Z",
-      "created_at": "2026-10-17T17:14:46.490Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "Chuyển một phần traffic sang model mới để kiểm tra trước khi rollout",
+      "sourceUrl": "https://chatgpt.com/c/6ad3ac6c-9c14-83ec-afd2-878c39fd1088",
+      "sourceTitle": "KServe nổi bật gì"
     },
     {
+      "id": "7fad2aed-79b9-44d9-adb3-8f650d92cea9",
       "word": "Allocate sufficient persistent disk space",
       "phonetic": "",
       "meaning": "Phân bổ đủ dung lượng đĩa lưu trữ bền vững",
       "example": "Allocate sufficient persistent disk space to the Hadoop cluster, and store the intermediate data of that particular Hadoop job on native HDFS",
-      "contextSentence": "Allocate sufficient persistent disk space to the Hadoop cluster, and store the intermediate data of that particular Hadoop job on native HDFS",
-      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "7fad2aed-79b9-44d9-adb3-8f650d92cea9",
+      "created_at": "2026-10-19T15:48:25.125Z",
       "review_level": 0,
       "next_review": "2026-10-19T15:48:25.125Z",
-      "created_at": "2026-10-19T15:48:25.125Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "Allocate sufficient persistent disk space to the Hadoop cluster, and store the intermediate data of that particular Hadoop job on native HDFS",
+      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "816bc779-870f-4f0e-84a9-e52ad7658e40",
       "word": "load balancing",
       "phonetic": "/loʊd ˈbælənsɪŋ/",
       "meaning": "cân bằng tải",
-      "description": "noun - the process of distributing network traffic across multiple servers",
       "example": "Load balancing helps prevent any single server from becoming overloaded.",
       "tags": [
         "networking",
         "performance",
         "reliability"
       ],
-      "contextSentence": "Load balancing helps prevent any single server from becoming overloaded.",
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "id": "816bc779-870f-4f0e-84a9-e52ad7658e40",
+      "created_at": "2026-10-18T03:16:28.324Z",
       "review_level": 5,
       "next_review": "2026-10-18T03:16:28.324Z",
-      "created_at": "2026-10-18T03:16:28.324Z",
       "wrong_count": 0,
-      "status": "mastered"
+      "status": "mastered",
+      "description": "noun - the process of distributing network traffic across multiple servers",
+      "contextSentence": "Load balancing helps prevent any single server from becoming overloaded.",
+      "sourceUrl": "",
+      "sourceTitle": ""
     },
     {
+      "id": "81eeb78f-3a16-49cd-b3d3-323cabd681ca",
       "word": "backpressure",
       "phonetic": "/ˈbækˌpreʃər/",
       "meaning": "áp lực ngược, cơ chế chống quá tải",
-      "description": "noun - cơ chế kiểm soát luồng khi hệ thống nhận dữ liệu nhanh hơn khả năng xử lý",
       "example": "The streaming job applied backpressure to slow down producers when the consumer lag grew too high.",
       "tags": [
         "streaming",
         "performance",
         "data-engineering"
       ],
-      "contextSentence": "The streaming job applied backpressure to slow down producers when the consumer lag grew too high.",
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "id": "81eeb78f-3a16-49cd-b3d3-323cabd681ca",
+      "created_at": "2026-10-15T15:02:57.363Z",
       "review_level": 0,
       "next_review": "2026-10-15T15:02:57.363Z",
-      "created_at": "2026-10-15T15:02:57.363Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "noun - cơ chế kiểm soát luồng khi hệ thống nhận dữ liệu nhanh hơn khả năng xử lý",
+      "contextSentence": "The streaming job applied backpressure to slow down producers when the consumer lag grew too high.",
+      "sourceUrl": "",
+      "sourceTitle": ""
     },
     {
+      "id": "83202d93-9e0a-4e75-86d0-da01b476918c",
       "word": "decouples",
       "phonetic": "/diːˈkʌpəlz/",
       "meaning": "tách rời (các nhà sản xuất khỏi người tiêu dùng, giúp hai bên hoạt động độc lập, không phụ thuộc trực tiếp vào nhau)",
       "example": "Pub/Sub decouples producers and consumers, and Dataflow writing Avro to Cloud Storage (space- and cost-efficient raw storage) plus BigQuery gives near real-time SQL and long-term retention.",
-      "contextSentence": "Pub/Sub decouples producers and consumers, and Dataflow writing Avro to Cloud Storage (space- and cost-efficient raw storage) plus BigQuery gives near real-time SQL and long-term retention.",
-      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "83202d93-9e0a-4e75-86d0-da01b476918c",
+      "created_at": "2026-10-21T04:26:10.076Z",
       "review_level": 0,
       "next_review": "2026-10-21T04:26:10.076Z",
-      "created_at": "2026-10-21T04:26:10.076Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "Pub/Sub decouples producers and consumers, and Dataflow writing Avro to Cloud Storage (space- and cost-efficient raw storage) plus BigQuery gives near real-time SQL and long-term retention.",
+      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "855a6c39-e3dc-45ba-87f4-ac75b6425bcd",
       "word": "proof",
       "phonetic": "/pruːf/",
       "meaning": "bằng chứng xác thực (dùng để xác minh danh tính hoặc tính hợp lệ, ví dụ: bằng chứng xác thực email hoặc trạng thái vô hiệu hóa)",
       "example": "; cần từ chối proof khi email hoặc lần vô hiệu hóa đã đổi",
-      "contextSentence": "; cần từ chối proof khi email hoặc lần vô hiệu hóa đã đổi",
-      "sourceUrl": "https://github.com/eztax-vn/eztax-authen/pull/113",
-      "sourceTitle": "[EZTAX-507] Secure account deactivation and recovery by duc-dn · Pull Request #113 · eztax-vn/eztax-authen",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "855a6c39-e3dc-45ba-87f4-ac75b6425bcd",
+      "created_at": "2026-11-03T02:41:22.724Z",
       "review_level": 0,
       "next_review": "2026-11-03T02:41:22.724Z",
-      "created_at": "2026-11-03T02:41:22.724Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "; cần từ chối proof khi email hoặc lần vô hiệu hóa đã đổi",
+      "sourceUrl": "https://github.com/eztax-vn/eztax-authen/pull/113",
+      "sourceTitle": "[EZTAX-507] Secure account deactivation and recovery by duc-dn · Pull Request #113 · eztax-vn/eztax-authen"
     },
     {
+      "id": "85f7f09f-e39d-4c90-a9f7-1f199b875e34",
       "word": "likelihood",
       "phonetic": "/ˈlaɪklihʊd/",
       "meaning": "khả năng (một khách hàng sẽ mua sản phẩm), xác suất",
       "example": "You are working on a linear regression model on BigQuery ML to predict a customer's likelihood of purchasing your company's products.",
-      "contextSentence": "You are working on a linear regression model on BigQuery ML to predict a customer's likelihood of purchasing your company's products.",
-      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "85f7f09f-e39d-4c90-a9f7-1f199b875e34",
+      "created_at": "2026-10-22T15:40:43.098Z",
       "review_level": 0,
       "next_review": "2026-10-22T15:40:43.098Z",
-      "created_at": "2026-10-22T15:40:43.098Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "You are working on a linear regression model on BigQuery ML to predict a customer's likelihood of purchasing your company's products.",
+      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "8ddf4030-c6d6-4838-9cad-4268cf06df06",
       "word": "glossary",
       "phonetic": "/ˈɡlɒsəri/",
       "meaning": "bảng chú giải thuật ngữ",
-      "description": "[noun] A list of terms in a special subject, field, or area of usage, with accompanying definitions.",
       "example": "The textbook includes a glossary of technical terms at the end.",
       "tags": [
         "noun"
       ],
-      "contextSentence": "The textbook includes a glossary of technical terms at the end.",
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "id": "8ddf4030-c6d6-4838-9cad-4268cf06df06",
+      "created_at": "2026-10-24T13:16:57.992Z",
       "review_level": 0,
       "next_review": "2026-10-24T13:16:57.992Z",
-      "created_at": "2026-10-24T13:16:57.992Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "[noun] A list of terms in a special subject, field, or area of usage, with accompanying definitions.",
+      "contextSentence": "The textbook includes a glossary of technical terms at the end.",
+      "sourceUrl": "",
+      "sourceTitle": ""
     },
     {
+      "id": "8fcfda08-c024-4f51-bdc7-4370cea3481c",
       "word": "in charge of",
       "phonetic": "",
       "meaning": "phụ trách",
       "example": "You are in charge of the voting infrastructure and must ensure that the platform can handle the load and that all votes are processed.",
-      "contextSentence": "You are in charge of the voting infrastructure and must ensure that the platform can handle the load and that all votes are processed.",
-      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "8fcfda08-c024-4f51-bdc7-4370cea3481c",
+      "created_at": "2026-10-15T16:12:46.671Z",
       "review_level": 0,
       "next_review": "2026-10-15T16:12:46.671Z",
-      "created_at": "2026-10-15T16:12:46.671Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "You are in charge of the voting infrastructure and must ensure that the platform can handle the load and that all votes are processed.",
+      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "9cb161c0-13d2-458d-85f8-475b44d2c39a",
       "word": "bottleneck",
       "phonetic": "/ˈbɑːtlnek/",
       "meaning": "điểm nghẽn cổ chai, nút thắt cổ chai",
-      "description": "noun - a point in a system where performance is limited, slowing down the whole process",
       "example": "The database is the main bottleneck in our system architecture, so we need to optimize it.",
       "tags": [
         "performance",
         "system-design",
         "problem"
       ],
-      "contextSentence": "The database is the main bottleneck in our system architecture, so we need to optimize it.",
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "id": "9cb161c0-13d2-458d-85f8-475b44d2c39a",
+      "created_at": "2026-10-18T03:16:28.324Z",
       "review_level": 0,
       "next_review": "2026-10-18T03:16:28.324Z",
-      "created_at": "2026-10-18T03:16:28.324Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "noun - a point in a system where performance is limited, slowing down the whole process",
+      "contextSentence": "The database is the main bottleneck in our system architecture, so we need to optimize it.",
+      "sourceUrl": "",
+      "sourceTitle": ""
     },
     {
+      "id": "a0aed019-a501-4fe6-a24a-f34423f97b0f",
       "word": "predicate pushdown",
       "phonetic": "/ˈprɛdɪkət ˈpʊʃdaʊn/",
       "meaning": "đẩy điều kiện lọc xuống (xử lý ở tầng dữ liệu gần nguồn hơn)",
-      "description": "[noun] An optimization technique in query processing where filter conditions (predicates) are pushed down to the data source or storage layer to reduce the amount of data read and transferred.",
       "example": "Predicate pushdown allows the query engine to skip reading row groups that cannot match the filter, dramatically improving performance.",
       "tags": [
         "noun"
       ],
-      "contextSentence": "Predicate pushdown allows the query engine to skip reading row groups that cannot match the filter, dramatically improving performance.",
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "id": "a0aed019-a501-4fe6-a24a-f34423f97b0f",
+      "created_at": "2026-10-28T03:07:59.258Z",
       "review_level": 0,
       "next_review": "2026-10-28T03:07:59.258Z",
-      "created_at": "2026-10-28T03:07:59.258Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "[noun] An optimization technique in query processing where filter conditions (predicates) are pushed down to the data source or storage layer to reduce the amount of data read and transferred.",
+      "contextSentence": "Predicate pushdown allows the query engine to skip reading row groups that cannot match the filter, dramatically improving performance.",
+      "sourceUrl": "",
+      "sourceTitle": ""
     },
     {
+      "id": "a59a7c14-9f9d-4f1e-b81d-e778bd0c5230",
       "word": "guarantees",
       "phonetic": "/ˌɡærənˈtiːz/",
       "meaning": "đảm bảo (rằng) — trong ngữ cảnh CNTT: giải pháp đảm bảo được khả năng vận hành production, giao hàng bất đồng bộ tới CRM và backfilling khi cần",
       "example": "Your Company is already using Cloud Dataflow, Cloud Composer, Cloud Dataproc  What is the most cost-effective solution that guarantees production industrialization, async delivery to the CRM, and backfilling when needed?",
-      "contextSentence": "Your Company is already using Cloud Dataflow, Cloud Composer, Cloud Dataproc  What is the most cost-effective solution that guarantees production industrialization, async delivery to the CRM, and backfilling when needed?",
-      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "a59a7c14-9f9d-4f1e-b81d-e778bd0c5230",
+      "created_at": "2026-10-25T09:47:44.336Z",
       "review_level": 0,
       "next_review": "2026-10-25T09:47:44.336Z",
-      "created_at": "2026-10-25T09:47:44.336Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "Your Company is already using Cloud Dataflow, Cloud Composer, Cloud Dataproc  What is the most cost-effective solution that guarantees production industrialization, async delivery to the CRM, and backfilling when needed?",
+      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "a8a8d6e8-f98d-4126-b129-5e786ffffb8d",
       "word": "versus",
       "phonetic": "/ˈvɜːrsəs/",
       "meaning": "so với, thay vì (dùng để so sánh hai phương án)",
       "example": "Use few large tables versus too many small tables",
-      "contextSentence": "Use few large tables versus too many small tables",
-      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "a8a8d6e8-f98d-4126-b129-5e786ffffb8d",
+      "created_at": "2026-10-25T08:52:23.844Z",
       "review_level": 0,
       "next_review": "2026-10-25T08:52:23.844Z",
-      "created_at": "2026-10-25T08:52:23.844Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "Use few large tables versus too many small tables",
+      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "a9f7abef-5f68-43ad-ad6c-3aa978b79d39",
       "word": "guard",
       "phonetic": "/ɡɑːrd/",
       "meaning": "cơ chế bảo vệ (trong ngữ cảnh schema, ý chỉ các quy tắc bảo vệ nhánh)",
       "example": "API quy tắc nhánh trả các quy tắc yêu cầu PR, chống xóa nhánh và chống ghi đè lịch sử; không có quy tắc required_status_checks cho schema guard.",
-      "contextSentence": "API quy tắc nhánh trả các quy tắc yêu cầu PR, chống xóa nhánh và chống ghi đè lịch sử; không có quy tắc required_status_checks cho schema guard.",
-      "sourceUrl": "https://gsd.eztax.vn/eztax/notifications/",
-      "sourceTitle": "eztax - Inbox",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "a9f7abef-5f68-43ad-ad6c-3aa978b79d39",
+      "created_at": "2026-11-19T03:17:39.040Z",
       "review_level": 0,
       "next_review": "2026-11-19T03:17:39.040Z",
-      "created_at": "2026-11-19T03:17:39.040Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "API quy tắc nhánh trả các quy tắc yêu cầu PR, chống xóa nhánh và chống ghi đè lịch sử; không có quy tắc required_status_checks cho schema guard.",
+      "sourceUrl": "https://gsd.eztax.vn/eztax/notifications/",
+      "sourceTitle": "eztax - Inbox"
     },
     {
+      "id": "aad6fb3f-28c0-4e54-b804-500a7338a9d6",
       "word": "conduct",
       "phonetic": "/kənˈdʌkt/",
       "meaning": "tiến hành, thực hiện",
       "example": "you have been asked to use Google Cloud Services to move this backup, conduct preliminary analysis using ANSI SQL and then automate transformations with Apache Spark.",
-      "contextSentence": "you have been asked to use Google Cloud Services to move this backup, conduct preliminary analysis using ANSI SQL and then automate transformations with Apache Spark.",
-      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "aad6fb3f-28c0-4e54-b804-500a7338a9d6",
+      "created_at": "2026-10-25T14:00:24.214Z",
       "review_level": 0,
       "next_review": "2026-10-25T14:00:24.214Z",
-      "created_at": "2026-10-25T14:00:24.214Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "you have been asked to use Google Cloud Services to move this backup, conduct preliminary analysis using ANSI SQL and then automate transformations with Apache Spark.",
+      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "ab7569db-5e5f-4b6b-a458-39a2ee2a2761",
       "word": "fusion",
       "phonetic": "/ˈfjuːʒn/",
       "meaning": "sự hợp nhất / sự gộp chung (trong ngữ cảnh CNTT: kỹ thuật tối ưu hóa gộp nhiều bước xử lý thành một bước duy nhất, đặc biệt là trong Dataflow/Apache Beam)",
       "example": "You want to prevent the fusion optimization used by Dataflow so that incorrectly performed optimizations are avoided.",
-      "contextSentence": "You want to prevent the fusion optimization used by Dataflow so that incorrectly performed optimizations are avoided.",
-      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "ab7569db-5e5f-4b6b-a458-39a2ee2a2761",
-      "review_level": 0,
-      "next_review": "2026-10-20T15:13:47.729Z",
       "created_at": "2026-10-20T15:13:47.729Z",
-      "wrong_count": 0,
-      "status": "new"
+      "review_level": 0,
+      "next_review": "2026-12-16T16:46:13.556Z",
+      "wrong_count": 1,
+      "status": "learning",
+      "description": "",
+      "contextSentence": "You want to prevent the fusion optimization used by Dataflow so that incorrectly performed optimizations are avoided.",
+      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "aeba837d-30ed-45fd-8f69-6c200c119bc7",
       "word": "Cohort",
       "phonetic": "/ˈkoʊ.hɔːrt/",
       "meaning": "nhóm người có cùng đặc điểm; đoàn quân La Mã",
       "example": "Cohort",
-      "contextSentence": "Cohort",
-      "sourceUrl": "https://www.google.com/search?q=COHORT&oq=COHORT&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQABiABDIHCAIQABiABDIHCAMQABiABDIHCAQQABiABDIHCAUQABiABDIHCAYQABiABDIHCAcQABiABDIHCAgQABiABDIHCAkQABiABNIBCDE1NjBqMGo3qAIAsAIA&sourceid=chrome&source=chrome.ob&ie=UTF-8",
-      "sourceTitle": "COHORT - Tìm trên Google",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "aeba837d-30ed-45fd-8f69-6c200c119bc7",
+      "created_at": "2026-10-27T08:44:12.263Z",
       "review_level": 0,
       "next_review": "2026-10-27T08:44:12.263Z",
-      "created_at": "2026-10-27T08:44:12.263Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "Cohort",
+      "sourceUrl": "https://www.google.com/search?q=COHORT&oq=COHORT&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQABiABDIHCAIQABiABDIHCAMQABiABDIHCAQQABiABDIHCAUQABiABDIHCAYQABiABDIHCAcQABiABDIHCAgQABiABDIHCAkQABiABNIBCDE1NjBqMGo3qAIAsAIA&sourceid=chrome&source=chrome.ob&ie=UTF-8",
+      "sourceTitle": "COHORT - Tìm trên Google"
     },
     {
+      "id": "b6f62b7e-b9ea-40b8-88fe-da09abe7076e",
       "word": "folding",
       "phonetic": "/ˈfəʊldɪŋ/",
       "meaning": "sự gấp; việc gấp (thu gọn) — trong CNTT: gấp biểu thức/hằng số",
-      "description": "[noun] The act of bending something over onto itself so that it lies flat, or the state of being folded.; (Computing) The process of simplifying or collapsing expressions or structures at compile time, as in constant folding.",
       "example": "The folding of the map took longer than expected.",
       "tags": [
         "noun"
       ],
-      "contextSentence": "The folding of the map took longer than expected.",
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "id": "b6f62b7e-b9ea-40b8-88fe-da09abe7076e",
+      "created_at": "2026-10-28T03:09:57.243Z",
       "review_level": 0,
       "next_review": "2026-10-28T03:09:57.243Z",
-      "created_at": "2026-10-28T03:09:57.243Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "[noun] The act of bending something over onto itself so that it lies flat, or the state of being folded.; (Computing) The process of simplifying or collapsing expressions or structures at compile time, as in constant folding.",
+      "contextSentence": "The folding of the map took longer than expected.",
+      "sourceUrl": "",
+      "sourceTitle": ""
     },
     {
+      "id": "b8b8b7ab-05ec-4e92-bb4f-337a6bab07d3",
       "word": "Decouple",
       "phonetic": "/diːˈkʌpəl/",
       "meaning": "tách rời, tách khỏi sự phụ thuộc",
-      "description": "[verb] to separate two or more things that were previously connected or dependent on each other; to remove the connection or relationship between two systems, ideas, or processes",
       "example": "The company decided to decouple its software from the hardware.",
       "tags": [
         "verb"
       ],
-      "contextSentence": "The company decided to decouple its software from the hardware.",
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "id": "b8b8b7ab-05ec-4e92-bb4f-337a6bab07d3",
+      "created_at": "2026-10-18T03:02:46.504Z",
       "review_level": 0,
       "next_review": "2026-10-18T03:02:46.504Z",
-      "created_at": "2026-10-18T03:02:46.504Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "[verb] to separate two or more things that were previously connected or dependent on each other; to remove the connection or relationship between two systems, ideas, or processes",
+      "contextSentence": "The company decided to decouple its software from the hardware.",
+      "sourceUrl": "",
+      "sourceTitle": ""
     },
     {
+      "id": "b8efeeaa-9415-487d-846c-258a6cf94046",
       "word": "seismic data",
       "phonetic": "",
       "meaning": "Dữ liệu địa chấn",
       "example": "You architect a system to analyze seismic data.",
-      "contextSentence": "You architect a system to analyze seismic data.",
-      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "b8efeeaa-9415-487d-846c-258a6cf94046",
+      "created_at": "2026-10-28T02:08:07.221Z",
       "review_level": 0,
       "next_review": "2026-10-28T02:08:07.221Z",
-      "created_at": "2026-10-28T02:08:07.221Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "You architect a system to analyze seismic data.",
+      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "b9f89e49-86c9-4d5c-9903-84df44ac6203",
+      "word": "accelerates",
+      "phonetic": "",
+      "meaning": "accelerates",
+      "example": "A GPU accelerates TensorFlow training while still allowing custom operations to run on the CPU, and is cost-effective.",
+      "tags": [
+        "web-clipping"
+      ],
+      "created_at": "2026-12-14T08:56:14.235Z",
+      "review_level": 0,
+      "next_review": "2026-12-14T08:56:14.235Z",
+      "wrong_count": 0,
+      "status": "new",
+      "description": "",
+      "contextSentence": "A GPU accelerates TensorFlow training while still allowing custom operations to run on the CPU, and is cost-effective.",
+      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
+    },
+    {
+      "id": "bf12c32f-6e12-456f-8f8a-e2c179191391",
       "word": "Sentiment",
       "phonetic": "/ˈsen.tɪ.mənt/",
       "meaning": "Cảm xúc, tình cảm, thái độ, quan điểm",
       "example": "Sentiment",
-      "contextSentence": "Sentiment",
-      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "bf12c32f-6e12-456f-8f8a-e2c179191391",
+      "created_at": "2026-10-22T16:09:16.035Z",
       "review_level": 0,
       "next_review": "2026-10-22T16:09:16.035Z",
-      "created_at": "2026-10-22T16:09:16.035Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "Sentiment",
+      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "d38d9a8f-ac11-4674-add7-3a99dca441c4",
       "word": "single point of failure",
       "phonetic": "/ˈsɪŋɡl pɔɪnt əv ˈfeɪljər/",
       "meaning": "điểm lỗi duy nhất (khi hỏng sẽ làm sập toàn hệ thống)",
-      "description": "noun - a component whose failure would cause the entire system to stop working",
       "example": "We added a backup server to eliminate the single point of failure in our architecture.",
       "tags": [
         "reliability",
         "risk",
         "system-design"
       ],
-      "contextSentence": "We added a backup server to eliminate the single point of failure in our architecture.",
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "id": "d38d9a8f-ac11-4674-add7-3a99dca441c4",
+      "created_at": "2026-10-18T03:16:28.324Z",
       "review_level": 0,
       "next_review": "2026-10-18T03:16:28.324Z",
-      "created_at": "2026-10-18T03:16:28.324Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "noun - a component whose failure would cause the entire system to stop working",
+      "contextSentence": "We added a backup server to eliminate the single point of failure in our architecture.",
+      "sourceUrl": "",
+      "sourceTitle": ""
     },
     {
+      "id": "d7bee03b-bdb1-4f02-bbe3-21314ec81302",
       "word": "consulting company",
       "phonetic": "",
       "meaning": "Công ty tư vấn",
       "example": "You are working for a consulting company that offers BigQuery optimization services.",
-      "contextSentence": "You are working for a consulting company that offers BigQuery optimization services.",
-      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "d7bee03b-bdb1-4f02-bbe3-21314ec81302",
+      "created_at": "2026-10-25T09:34:53.859Z",
       "review_level": 0,
       "next_review": "2026-10-25T09:34:53.859Z",
-      "created_at": "2026-10-25T09:34:53.859Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "You are working for a consulting company that offers BigQuery optimization services.",
+      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "dbe216ba-5256-44a2-903b-0d63fdbdf9f6",
       "word": "artifacts",
       "phonetic": "/ˈɑːrtɪfækts/",
       "meaning": "các sản phẩm đầu ra (trong ngữ cảnh CNTT/ML pipeline: các tệp kết quả được tạo ra trong quá trình xử lý như thống kê dữ liệu, checkpoint mô hình, kết quả đánh giá...)",
       "example": "Track key inputs and output artifacts of the pipeline steps, like dataset statistics, dataset anomalies (if any), transformed data and schemas, model checkpoints, and model evaluation results.",
-      "contextSentence": "Track key inputs and output artifacts of the pipeline steps, like dataset statistics, dataset anomalies (if any), transformed data and schemas, model checkpoints, and model evaluation results.",
-      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "dbe216ba-5256-44a2-903b-0d63fdbdf9f6",
+      "created_at": "2026-10-20T15:35:13.888Z",
       "review_level": 0,
       "next_review": "2026-10-20T15:35:13.888Z",
-      "created_at": "2026-10-20T15:35:13.888Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "Track key inputs and output artifacts of the pipeline steps, like dataset statistics, dataset anomalies (if any), transformed data and schemas, model checkpoints, and model evaluation results.",
+      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "edd40cc6-09a7-4852-8207-2e71a1eaa43a",
       "word": "accommodate",
       "phonetic": "/əˈkɒmədeɪt/",
       "meaning": "đáp ứng, chứa đựng, thích nghi",
       "example": "Projects are further multiplied to accommodate different stages of deployments and target audiences.",
-      "contextSentence": "Projects are further multiplied to accommodate different stages of deployments and target audiences.",
-      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "edd40cc6-09a7-4852-8207-2e71a1eaa43a",
+      "created_at": "2026-10-15T16:24:21.950Z",
       "review_level": 0,
       "next_review": "2026-10-17T11:18:31.351Z",
-      "created_at": "2026-10-15T16:24:21.950Z",
       "wrong_count": 2,
-      "status": "learning"
+      "status": "learning",
+      "description": "",
+      "contextSentence": "Projects are further multiplied to accommodate different stages of deployments and target audiences.",
+      "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "ee3044c4-88e4-4c34-88bb-5fc5c13f204b",
       "word": "scalability",
       "phonetic": "/ˌskeɪləˈbɪləti/",
       "meaning": "khả năng mở rộng",
-      "description": "noun - the ability of a system to handle growing amounts of work or users",
       "example": "We designed the architecture with scalability in mind so it can support millions of users.",
       "tags": [
         "system-design",
         "growth",
         "capacity"
       ],
-      "contextSentence": "We designed the architecture with scalability in mind so it can support millions of users.",
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "id": "ee3044c4-88e4-4c34-88bb-5fc5c13f204b",
+      "created_at": "2026-10-18T03:16:28.324Z",
       "review_level": 0,
       "next_review": "2026-10-18T03:16:28.324Z",
-      "created_at": "2026-10-18T03:16:28.324Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "noun - the ability of a system to handle growing amounts of work or users",
+      "contextSentence": "We designed the architecture with scalability in mind so it can support millions of users.",
+      "sourceUrl": "",
+      "sourceTitle": ""
     },
     {
+      "id": "ef67be23-e063-4636-9dca-bda196387f16",
       "word": "permanent tables",
       "phonetic": "",
       "meaning": "Bảng vĩnh viễn",
       "example": "Link as permanent tables in BigQuery for query.",
-      "contextSentence": "Link as permanent tables in BigQuery for query.",
-      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "ef67be23-e063-4636-9dca-bda196387f16",
+      "created_at": "2026-10-27T16:50:53.651Z",
       "review_level": 0,
       "next_review": "2026-10-27T16:50:53.651Z",
-      "created_at": "2026-10-27T16:50:53.651Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "Link as permanent tables in BigQuery for query.",
+      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "f9062530-75f6-4143-8c89-f1805773476d",
       "word": "federated queries",
       "phonetic": "",
       "meaning": "Truy vấn liên hợp",
       "example": "Keep the data on Cloud Storage, Use federated queries for data queries and transformations.",
-      "contextSentence": "Keep the data on Cloud Storage, Use federated queries for data queries and transformations.",
-      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "f9062530-75f6-4143-8c89-f1805773476d",
+      "created_at": "2026-10-24T13:45:44.269Z",
       "review_level": 0,
       "next_review": "2026-10-24T13:45:44.269Z",
-      "created_at": "2026-10-24T13:45:44.269Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "Keep the data on Cloud Storage, Use federated queries for data queries and transformations.",
+      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "f9598d02-d5c3-4625-8fc6-f4e9a230689f",
       "word": "informed",
       "phonetic": "/ɪnˈfɔːrmd/",
       "meaning": "được cung cấp thông tin, được định hình bởi dữ liệu (trong ngữ cảnh này: mô hình được 'nuôi dưỡng'/cập nhật nhờ lịch sử dữ liệu)",
       "example": "Retraining on the combination of existing and new data keeps the model informed by history while adapting to new behavior; training only on new data discards useful signal, and using new/old data purely as a test set means the model never learns from it.",
-      "contextSentence": "Retraining on the combination of existing and new data keeps the model informed by history while adapting to new behavior; training only on new data discards useful signal, and using new/old data purely as a test set means the model never learns from it.",
-      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "f9598d02-d5c3-4625-8fc6-f4e9a230689f",
+      "created_at": "2026-10-25T12:00:37.284Z",
       "review_level": 0,
       "next_review": "2026-10-25T12:00:37.284Z",
-      "created_at": "2026-10-25T12:00:37.284Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "Retraining on the combination of existing and new data keeps the model informed by history while adapting to new behavior; training only on new data discards useful signal, and using new/old data purely as a test set means the model never learns from it.",
+      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "fd3f1430-231e-43fa-b2f0-21c215fe0e33",
       "word": "leverages",
       "phonetic": "/ˈlev.ər.ɪdʒ.ɪz/",
       "meaning": "tận dụng",
       "example": "You have a complex data pipeline that moves data between cloud provider services and leverages services from each of the cloud providers.",
-      "contextSentence": "You have a complex data pipeline that moves data between cloud provider services and leverages services from each of the cloud providers.",
-      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
-      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi",
       "tags": [
         "web-clipping"
       ],
-      "description": "",
-      "id": "fd3f1430-231e-43fa-b2f0-21c215fe0e33",
+      "created_at": "2026-10-28T16:21:13.175Z",
       "review_level": 0,
       "next_review": "2026-10-28T16:21:13.175Z",
-      "created_at": "2026-10-28T16:21:13.175Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "",
+      "contextSentence": "You have a complex data pipeline that moves data between cloud provider services and leverages services from each of the cloud providers.",
+      "sourceUrl": "https://cert-psi-umber.vercel.app/GCP-PDE/GCP-PDE_Quiz_App.html",
+      "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "feb3b17c-6620-44e7-97c9-71042014d13e",
       "word": "lineage",
       "phonetic": "/ˈlɪniɪdʒ/",
       "meaning": "dòng dõi dữ liệu, nguồn gốc dữ liệu",
-      "description": "noun - thông tin truy vết nguồn gốc và đường đi của dữ liệu qua các bước xử lý",
       "example": "Data lineage helped us trace a reporting bug back to a faulty transformation three pipelines upstream.",
       "tags": [
         "governance",
         "data-engineering",
         "observability"
       ],
-      "contextSentence": "Data lineage helped us trace a reporting bug back to a faulty transformation three pipelines upstream.",
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "id": "feb3b17c-6620-44e7-97c9-71042014d13e",
+      "created_at": "2026-10-15T15:02:57.363Z",
       "review_level": 5,
       "next_review": "2026-10-15T15:02:57.363Z",
-      "created_at": "2026-10-15T15:02:57.363Z",
       "wrong_count": 0,
-      "status": "mastered"
+      "status": "mastered",
+      "description": "noun - thông tin truy vết nguồn gốc và đường đi của dữ liệu qua các bước xử lý",
+      "contextSentence": "Data lineage helped us trace a reporting bug back to a faulty transformation three pipelines upstream.",
+      "sourceUrl": "",
+      "sourceTitle": ""
     }
   ],
   "grammar_notes": [
     {
+      "id": "5ae8d796-9911-42e2-9f1b-5f71c4b5d3ee",
       "title": "Câu điều kiện loại 3 (Third Conditional)",
+      "content": "[Công thức]: If + S + had + V3/ed, S + would/could + have + V3/ed\n\n[Cách dùng]: Diễn tả một điều kiện và kết quả hoàn toàn trái ngược với thực tế đã xảy ra trong quá khứ. Thường dùng để diễn tả sự tiếc nuối, trách móc hoặc giả định lịch sử.\n\n[Lưu ý]: Đảo ngữ: Had + S + (not) + V3/ed, S + would have + V3/ed (bỏ If). Ví dụ: Had I known earlier, I would have warned you.",
+      "example": "If I had known about the traffic jam, I would have taken the subway.\n(Nếu tôi biết trước về vụ tắc đường, tôi đã đi tàu điện ngầm rồi.)\n\nIf she had practiced more, she could have passed the test.\n(Nếu cô ấy luyện tập nhiều hơn, cô ấy đã có thể đỗ bài thi rồi.)",
+      "tags": [
+        "conditionals",
+        "past-unreal",
+        "b2-grammar"
+      ],
+      "review_level": 0,
+      "next_review": "2026-10-26T09:32:51.053Z",
+      "created_at": "2026-10-26T09:32:51.053Z",
       "formula": "If + S + had + V3/ed, S + would/could + have + V3/ed",
       "explanation": "Diễn tả một điều kiện và kết quả hoàn toàn trái ngược với thực tế đã xảy ra trong quá khứ. Thường dùng để diễn tả sự tiếc nuối, trách móc hoặc giả định lịch sử.",
       "notes": "Đảo ngữ: Had + S + (not) + V3/ed, S + would have + V3/ed (bỏ If). Ví dụ: Had I known earlier, I would have warned you.",
-      "example": "If I had known about the traffic jam, I would have taken the subway.\n(Nếu tôi biết trước về vụ tắc đường, tôi đã đi tàu điện ngầm rồi.)\n\nIf she had practiced more, she could have passed the test.\n(Nếu cô ấy luyện tập nhiều hơn, cô ấy đã có thể đỗ bài thi rồi.)",
       "examplesList": [
         {
           "english": "If I had known about the traffic jam, I would have taken the subway.",
@@ -987,140 +1016,141 @@
           "vietnamese": "Nếu cô ấy luyện tập nhiều hơn, cô ấy đã có thể đỗ bài thi rồi."
         }
       ],
-      "content": "[Công thức]: If + S + had + V3/ed, S + would/could + have + V3/ed\n\n[Cách dùng]: Diễn tả một điều kiện và kết quả hoàn toàn trái ngược với thực tế đã xảy ra trong quá khứ. Thường dùng để diễn tả sự tiếc nuối, trách móc hoặc giả định lịch sử.\n\n[Lưu ý]: Đảo ngữ: Had + S + (not) + V3/ed, S + would have + V3/ed (bỏ If). Ví dụ: Had I known earlier, I would have warned you.",
-      "tags": [
-        "conditionals",
-        "past-unreal",
-        "b2-grammar"
-      ],
       "exercises": {
+        "translation": [
+          {
+            "id": "tr-cond3-1",
+            "hint": "Third conditional, forget key, wait outside",
+            "vietnamese": "Nếu hôm qua tôi không quên chìa khóa, tôi đã không phải đợi ngoài cửa suốt 2 tiếng.",
+            "suggestedEnglish": "If I hadn't forgotten my key yesterday, I wouldn't have had to wait outside for two hours.",
+            "targetGrammarPoint": "Third Conditional"
+          },
+          {
+            "id": "23bef792-c93c-4569-8abd-64f6b35ae401",
+            "hint": "If + S + had + V3/ed (check → checked); S + would + have + V3/ed (not have to → not have had to); penalty / fine",
+            "vietnamese": "Nếu tôi đã kiểm tra lại hợp đồng trước khi ký, chúng ta đã không phải chịu khoản phạt đó.",
+            "suggestedEnglish": "If I had double-checked the contract before signing, we wouldn't have had to pay that penalty.",
+            "targetGrammarPoint": "Câu điều kiện loại 3 (Third Conditional)"
+          },
+          {
+            "id": "36f337b0-6a63-42f3-ae2b-73f236f57af1",
+            "hint": "If + S + had + V3/ed (listen → listened); S + could + have + V3/ed (avoid); resignation wave / mass resignations",
+            "vietnamese": "Nếu ban lãnh đạo đã lắng nghe phản hồi của nhân viên, họ đã có thể tránh được làn sóng nghỉ việc đó.",
+            "suggestedEnglish": "If the leadership had listened to employee feedback, they could have avoided that wave of resignations.",
+            "targetGrammarPoint": "Câu điều kiện loại 3 (Third Conditional)"
+          },
+          {
+            "id": "9580739a-f67d-4250-8227-e5f96eb706c1",
+            "hint": "If + S + had + V3/ed (deploy → deployed); S + would + have + V3/ed (not happen → not have happened); system outage / crash",
+            "vietnamese": "Nếu chúng tôi đã triển khai bản cập nhật phần mềm sớm hơn, sự cố hệ thống tuần trước đã không xảy ra.",
+            "suggestedEnglish": "If we had deployed the software update earlier, last week's system outage wouldn't have happened.",
+            "targetGrammarPoint": "Câu điều kiện loại 3 (Third Conditional)"
+          }
+        ],
         "multipleChoice": [
           {
             "id": "mc-cond3-1",
-            "question": "If we _____ the early train yesterday, we wouldn't have missed the opening ceremony.",
             "options": [
               "had caught",
               "caught",
               "have caught",
               "would catch"
             ],
-            "correctAnswer": 0,
-            "explanation": "Mệnh đề If của câu điều kiện loại 3 dùng thì Quá khứ hoàn thành: had + V3/ed (had caught)."
+            "question": "If we _____ the early train yesterday, we wouldn't have missed the opening ceremony.",
+            "explanation": "Mệnh đề If của câu điều kiện loại 3 dùng thì Quá khứ hoàn thành: had + V3/ed (had caught).",
+            "correctAnswer": 0
           },
           {
             "id": "mc-cond3-2",
-            "question": "Had you told me earlier, I _____ you with the financial report.",
             "options": [
               "will assist",
               "would have assisted",
               "assisted",
               "am assisting"
             ],
-            "correctAnswer": 1,
-            "explanation": "Đảo ngữ câu điều kiện loại 3 (Had you told me...), mệnh đề chính dùng S + would have + V3/ed."
+            "question": "Had you told me earlier, I _____ you with the financial report.",
+            "explanation": "Đảo ngữ câu điều kiện loại 3 (Had you told me...), mệnh đề chính dùng S + would have + V3/ed.",
+            "correctAnswer": 1
           },
           {
             "id": "d42d69ec-eed6-4ba4-9cbe-c34af9c0739d",
-            "question": "If the marketing team ______ the client's feedback seriously, we wouldn't have lost the contract.",
             "options": [
               "took",
               "had taken",
               "would take",
               "would have taken"
             ],
-            "correctAnswer": 1,
-            "explanation": "Mệnh đề If của câu điều kiện loại 3 phải dùng thì quá khứ hoàn thành: 'had + V3/ed'. 'Had taken' là đáp án đúng. 'Took' (quá khứ đơn) thuộc câu điều kiện loại 2, không phù hợp với kết quả 'wouldn't have lost' trong quá khứ. 'Would take' và 'would have taken' không bao giờ đứng trong mệnh đề If của câu điều kiện loại 3."
+            "question": "If the marketing team ______ the client's feedback seriously, we wouldn't have lost the contract.",
+            "explanation": "Mệnh đề If của câu điều kiện loại 3 phải dùng thì quá khứ hoàn thành: 'had + V3/ed'. 'Had taken' là đáp án đúng. 'Took' (quá khứ đơn) thuộc câu điều kiện loại 2, không phù hợp với kết quả 'wouldn't have lost' trong quá khứ. 'Would take' và 'would have taken' không bao giờ đứng trong mệnh đề If của câu điều kiện loại 3.",
+            "correctAnswer": 1
           },
           {
             "id": "f4ce95cd-a18c-4741-bb6d-74e6c436a3a9",
-            "question": "Had I known the deadline was moved up, I ______ the report over the weekend.",
             "options": [
               "would finish",
               "would have finished",
               "had finished",
               "will finish"
             ],
-            "correctAnswer": 1,
-            "explanation": "Đây là dạng đảo ngữ của câu điều kiện loại 3: 'Had + S + V3/ed' thay cho 'If + S + had + V3/ed'. Mệnh đề chính vì thế cần 'would/could/might + have + V3/ed' → 'would have finished'. 'Would finish' là loại 2, 'had finished' không đúng vị trí, 'will finish' là tương lai."
+            "question": "Had I known the deadline was moved up, I ______ the report over the weekend.",
+            "explanation": "Đây là dạng đảo ngữ của câu điều kiện loại 3: 'Had + S + V3/ed' thay cho 'If + S + had + V3/ed'. Mệnh đề chính vì thế cần 'would/could/might + have + V3/ed' → 'would have finished'. 'Would finish' là loại 2, 'had finished' không đúng vị trí, 'will finish' là tương lai.",
+            "correctAnswer": 1
           },
           {
             "id": "fcf4af09-10bd-4af6-8176-9c105bfa869d",
-            "question": "The project ______ on time if the supplier hadn't delivered the wrong materials.",
             "options": [
               "would have been completed",
               "would be completed",
               "had been completed",
               "will have been completed"
             ],
-            "correctAnswer": 0,
-            "explanation": "Mệnh đề chính của câu điều kiện loại 3 dùng 'would/could/might + have + V3/ed'. Ở đây là bị động nên cần 'would have been + V3/ed' → 'would have been completed'. 'Would be completed' là loại 2; 'had been completed' không thể đứng làm mệnh đề chính; 'will have been completed' là tương lai hoàn thành, sai ngữ cảnh giả định quá khứ."
+            "question": "The project ______ on time if the supplier hadn't delivered the wrong materials.",
+            "explanation": "Mệnh đề chính của câu điều kiện loại 3 dùng 'would/could/might + have + V3/ed'. Ở đây là bị động nên cần 'would have been + V3/ed' → 'would have been completed'. 'Would be completed' là loại 2; 'had been completed' không thể đứng làm mệnh đề chính; 'will have been completed' là tương lai hoàn thành, sai ngữ cảnh giả định quá khứ.",
+            "correctAnswer": 0
           },
           {
             "id": "d521693d-9c68-4fdc-9343-f855f74dd8b3",
-            "question": "If she ______ the safety training, she would have known how to handle the equipment properly.",
             "options": [
               "attended",
               "has attended",
               "had attended",
               "would attend"
             ],
-            "correctAnswer": 2,
-            "explanation": "Mệnh đề If của câu điều kiện loại 3 cần 'had + V3/ed' → 'had attended'. 'Attended' (quá khứ đơn) là loại 2; 'has attended' (hiện tại hoàn thành) không dùng trong câu điều kiện loại 3; 'would attend' sai hoàn toàn vì 'would' không đứng trong mệnh đề If."
+            "question": "If she ______ the safety training, she would have known how to handle the equipment properly.",
+            "explanation": "Mệnh đề If của câu điều kiện loại 3 cần 'had + V3/ed' → 'had attended'. 'Attended' (quá khứ đơn) là loại 2; 'has attended' (hiện tại hoàn thành) không dùng trong câu điều kiện loại 3; 'would attend' sai hoàn toàn vì 'would' không đứng trong mệnh đề If.",
+            "correctAnswer": 2
           },
           {
             "id": "e70b7da5-91f8-43b3-8b1b-ff089d5ddb25",
-            "question": "We could have met the quarterly target, but we ______ more staff to the sales team earlier.",
             "options": [
               "didn't assign",
               "hadn't assigned",
               "wouldn't assign",
               "haven't assigned"
             ],
-            "correctAnswer": 0,
-            "explanation": "Câu này diễn tả thực tế đã xảy ra trái với giả định: 'could have met' (đã có thể đạt) nhưng thực tế là 'chúng tôi đã không phân bổ thêm nhân sự'. Mệnh đề nêu thực tế dùng quá khứ đơn: 'didn't assign'. Đây là biến thể của câu điều kiện loại 3 với 'but' thay cho 'if': 'We could have met... if we had assigned more staff' → thực tế 'we didn't assign'. 'Hadn't assigned' sẽ tạo nghĩa sai (đã không phân bổ — nhưng đây là mệnh đề thực tế, không phải giả định); 'wouldn't assign' và 'haven't assigned' sai thì."
-          }
-        ],
-        "translation": [
-          {
-            "id": "tr-cond3-1",
-            "vietnamese": "Nếu hôm qua tôi không quên chìa khóa, tôi đã không phải đợi ngoài cửa suốt 2 tiếng.",
-            "hint": "Third conditional, forget key, wait outside",
-            "suggestedEnglish": "If I hadn't forgotten my key yesterday, I wouldn't have had to wait outside for two hours.",
-            "targetGrammarPoint": "Third Conditional"
-          },
-          {
-            "id": "23bef792-c93c-4569-8abd-64f6b35ae401",
-            "vietnamese": "Nếu tôi đã kiểm tra lại hợp đồng trước khi ký, chúng ta đã không phải chịu khoản phạt đó.",
-            "hint": "If + S + had + V3/ed (check → checked); S + would + have + V3/ed (not have to → not have had to); penalty / fine",
-            "suggestedEnglish": "If I had double-checked the contract before signing, we wouldn't have had to pay that penalty.",
-            "targetGrammarPoint": "Câu điều kiện loại 3 (Third Conditional)"
-          },
-          {
-            "id": "36f337b0-6a63-42f3-ae2b-73f236f57af1",
-            "vietnamese": "Nếu ban lãnh đạo đã lắng nghe phản hồi của nhân viên, họ đã có thể tránh được làn sóng nghỉ việc đó.",
-            "hint": "If + S + had + V3/ed (listen → listened); S + could + have + V3/ed (avoid); resignation wave / mass resignations",
-            "suggestedEnglish": "If the leadership had listened to employee feedback, they could have avoided that wave of resignations.",
-            "targetGrammarPoint": "Câu điều kiện loại 3 (Third Conditional)"
-          },
-          {
-            "id": "9580739a-f67d-4250-8227-e5f96eb706c1",
-            "vietnamese": "Nếu chúng tôi đã triển khai bản cập nhật phần mềm sớm hơn, sự cố hệ thống tuần trước đã không xảy ra.",
-            "hint": "If + S + had + V3/ed (deploy → deployed); S + would + have + V3/ed (not happen → not have happened); system outage / crash",
-            "suggestedEnglish": "If we had deployed the software update earlier, last week's system outage wouldn't have happened.",
-            "targetGrammarPoint": "Câu điều kiện loại 3 (Third Conditional)"
+            "question": "We could have met the quarterly target, but we ______ more staff to the sales team earlier.",
+            "explanation": "Câu này diễn tả thực tế đã xảy ra trái với giả định: 'could have met' (đã có thể đạt) nhưng thực tế là 'chúng tôi đã không phân bổ thêm nhân sự'. Mệnh đề nêu thực tế dùng quá khứ đơn: 'didn't assign'. Đây là biến thể của câu điều kiện loại 3 với 'but' thay cho 'if': 'We could have met... if we had assigned more staff' → thực tế 'we didn't assign'. 'Hadn't assigned' sẽ tạo nghĩa sai (đã không phân bổ — nhưng đây là mệnh đề thực tế, không phải giả định); 'wouldn't assign' và 'haven't assigned' sai thì.",
+            "correctAnswer": 0
           }
         ]
-      },
-      "id": "5ae8d796-9911-42e2-9f1b-5f71c4b5d3ee",
-      "review_level": 0,
-      "next_review": "2026-10-26T09:32:51.053Z",
-      "created_at": "2026-10-26T09:32:51.053Z"
+      }
     },
     {
+      "id": "6acc8cbe-56c1-4878-9087-6776075c5a5d",
       "title": "Đảo ngữ No sooner / Hardly (Inversion)",
+      "content": "[Công thức]: No sooner had + S + V3/ed + than + S + V2/ed\n\n[Cách dùng]: Vừa mới... thì...\n\n[Lưu ý]: No sooner đi với THAN, Hardly đi với WHEN.",
+      "example": "No sooner had we arrived at the station than the train left.\n(Chúng tôi vừa mới đến ga thì đoàn tàu rời đi.)\n\nHardly had she closed her eyes when the phone rang.\n(Cô ấy vừa mới chợp mắt thì điện thoại reo.)",
+      "tags": [
+        "inversion",
+        "emphasis",
+        "advanced"
+      ],
+      "review_level": 0,
+      "next_review": "2026-10-26T09:07:38.869Z",
+      "created_at": "2026-10-26T09:07:38.869Z",
       "formula": "No sooner had + S + V3/ed + than + S + V2/ed | Hardly had + S + V3/ed + when + S + V2/ed",
       "explanation": "Cấu trúc đảo ngữ dùng để diễn đạt ý nghĩa \"Vừa mới... thì...\" (một hành động vừa kết thúc thì hành động khác xảy ra ngay lập tức).",
-      "example": "No sooner had we arrived at the station than the train left.\n(Chúng tôi vừa mới đến ga thì đoàn tàu rời đi.)\n\nHardly had she closed her eyes when the phone rang.\n(Cô ấy vừa mới chợp mắt thì điện thoại reo.)",
+      "notes": "Quy tắc vàng: \"No sooner\" bắt buộc đi với \"THAN\", còn \"Hardly / Scarcely\" bắt buộc đi với \"WHEN\". Không bao giờ nhầm lẫn cặp từ nối này trong các bài thi.",
       "examplesList": [
         {
           "english": "No sooner had we arrived at the station than the train left.",
@@ -1131,61 +1161,61 @@
           "vietnamese": "Cô ấy vừa mới chợp mắt thì điện thoại reo."
         }
       ],
-      "notes": "Quy tắc vàng: \"No sooner\" bắt buộc đi với \"THAN\", còn \"Hardly / Scarcely\" bắt buộc đi với \"WHEN\". Không bao giờ nhầm lẫn cặp từ nối này trong các bài thi.",
-      "tags": [
-        "inversion",
-        "emphasis",
-        "advanced"
-      ],
-      "content": "[Công thức]: No sooner had + S + V3/ed + than + S + V2/ed\n\n[Cách dùng]: Vừa mới... thì...\n\n[Lưu ý]: No sooner đi với THAN, Hardly đi với WHEN.",
       "exercises": {
+        "translation": [
+          {
+            "id": "tr-inv-1",
+            "hint": "No sooner had I..., than it started pouring",
+            "vietnamese": "Tôi vừa mới bước chân vào nhà thì trời bắt đầu đổ cơn mưa rào.",
+            "suggestedEnglish": "No sooner had I stepped into the house than it started pouring with rain.",
+            "targetGrammarPoint": "Inversion with No sooner"
+          }
+        ],
         "multipleChoice": [
           {
             "id": "mc-inv-1",
-            "question": "No sooner had the presentation begun _____ the fire alarm went off.",
             "options": [
               "when",
               "than",
               "then",
               "that"
             ],
-            "correctAnswer": 1,
-            "explanation": "Cấu trúc chuẩn là \"No sooner had... THAN...\". Đáp án \"when\" chỉ đi với Hardly/Scarcely."
+            "question": "No sooner had the presentation begun _____ the fire alarm went off.",
+            "explanation": "Cấu trúc chuẩn là \"No sooner had... THAN...\". Đáp án \"when\" chỉ đi với Hardly/Scarcely.",
+            "correctAnswer": 1
           },
           {
             "id": "mc-inv-2",
-            "question": "Hardly _____ asleep when a sudden loud noise woke him up.",
             "options": [
               "he had fallen",
               "had he fallen",
               "did he fall",
               "he fell"
             ],
-            "correctAnswer": 1,
-            "explanation": "Khi đảo ngữ với Hardly đứng đầu câu, trợ động từ \"had\" phải đảo lên trước chủ ngữ: Hardly had + S + V3/ed."
-          }
-        ],
-        "translation": [
-          {
-            "id": "tr-inv-1",
-            "vietnamese": "Tôi vừa mới bước chân vào nhà thì trời bắt đầu đổ cơn mưa rào.",
-            "hint": "No sooner had I..., than it started pouring",
-            "suggestedEnglish": "No sooner had I stepped into the house than it started pouring with rain.",
-            "targetGrammarPoint": "Inversion with No sooner"
+            "question": "Hardly _____ asleep when a sudden loud noise woke him up.",
+            "explanation": "Khi đảo ngữ với Hardly đứng đầu câu, trợ động từ \"had\" phải đảo lên trước chủ ngữ: Hardly had + S + V3/ed.",
+            "correctAnswer": 1
           }
         ]
-      },
-      "id": "6acc8cbe-56c1-4878-9087-6776075c5a5d",
-      "review_level": 0,
-      "next_review": "2026-10-26T09:07:38.869Z",
-      "created_at": "2026-10-26T09:07:38.869Z"
+      }
     },
     {
+      "id": "81efe4ad-acb1-41cd-9281-950662af40ac",
       "title": "Câu điều kiện hỗn hợp (Mixed Conditionals)",
+      "content": "[Công thức]: Type 1: If + S + had + V3/ed, S + would + V-inf (now) | Type 2: If + S + V2/ed, S + would have + V3/ed\n\n[Cách dùng]: Kết hợp giữa thời gian quá khứ và hiện tại. Loại phổ biến nhất là giả định một hành động không có thật trong quá khứ dẫn đến kết quả ở hiện tại (If had V3, S would V-inf now).\n\n[Lưu ý]: Dấu hiệu nhận biết: Mệnh đề If thường có \"yesterday / in the past / back then\", còn mệnh đề chính có \"now / today / at present\".",
+      "example": "If I had taken your advice back then, I wouldn't be in this trouble now.\n(Nếu hồi đó tôi nghe lời khuyên của bạn, thì bây giờ tôi đã không gặp rắc rối thế này.)\n\nIf he were smarter, he wouldn't have made that costly mistake.\n(Nếu anh ấy thông minh hơn, anh ấy đã không mắc phải sai lầm đắt giá đó.)",
+      "tags": [
+        "conditionals",
+        "mixed",
+        "c1-grammar",
+        "advanced"
+      ],
+      "review_level": 0,
+      "next_review": "2026-10-26T09:32:43.312Z",
+      "created_at": "2026-10-26T09:32:43.312Z",
       "formula": "Type 1: If + S + had + V3/ed, S + would + V-inf (now) | Type 2: If + S + V2/ed, S + would have + V3/ed",
       "explanation": "Kết hợp giữa thời gian quá khứ và hiện tại. Loại phổ biến nhất là giả định một hành động không có thật trong quá khứ dẫn đến kết quả ở hiện tại (If had V3, S would V-inf now).",
       "notes": "Dấu hiệu nhận biết: Mệnh đề If thường có \"yesterday / in the past / back then\", còn mệnh đề chính có \"now / today / at present\".",
-      "example": "If I had taken your advice back then, I wouldn't be in this trouble now.\n(Nếu hồi đó tôi nghe lời khuyên của bạn, thì bây giờ tôi đã không gặp rắc rối thế này.)\n\nIf he were smarter, he wouldn't have made that costly mistake.\n(Nếu anh ấy thông minh hơn, anh ấy đã không mắc phải sai lầm đắt giá đó.)",
       "examplesList": [
         {
           "english": "If I had taken your advice back then, I wouldn't be in this trouble now.",
@@ -1196,49 +1226,48 @@
           "vietnamese": "Nếu anh ấy thông minh hơn, anh ấy đã không mắc phải sai lầm đắt giá đó."
         }
       ],
-      "content": "[Công thức]: Type 1: If + S + had + V3/ed, S + would + V-inf (now) | Type 2: If + S + V2/ed, S + would have + V3/ed\n\n[Cách dùng]: Kết hợp giữa thời gian quá khứ và hiện tại. Loại phổ biến nhất là giả định một hành động không có thật trong quá khứ dẫn đến kết quả ở hiện tại (If had V3, S would V-inf now).\n\n[Lưu ý]: Dấu hiệu nhận biết: Mệnh đề If thường có \"yesterday / in the past / back then\", còn mệnh đề chính có \"now / today / at present\".",
-      "tags": [
-        "conditionals",
-        "mixed",
-        "c1-grammar",
-        "advanced"
-      ],
       "exercises": {
+        "translation": [
+          {
+            "id": "tr-condmix-1",
+            "hint": "If you had gone to bed early, you wouldn't feel so exhausted now",
+            "vietnamese": "Nếu hôm qua bạn đi ngủ sớm thì sáng nay bạn đã không mệt mỏi như bây giờ.",
+            "suggestedEnglish": "If you had gone to bed early yesterday, you wouldn't feel so exhausted right now.",
+            "targetGrammarPoint": "Mixed Conditionals"
+          }
+        ],
         "multipleChoice": [
           {
             "id": "mc-condmix-1",
-            "question": "If he had accepted the scholarship last year, he _____ in Cambridge right now.",
             "options": [
               "would study",
               "would be studying",
               "had studied",
               "will study"
             ],
-            "correctAnswer": 1,
-            "explanation": "Điều kiện trong quá khứ (last year -> had accepted) dẫn đến kết quả đang tiếp diễn ở hiện tại (right now -> would be studying)."
-          }
-        ],
-        "translation": [
-          {
-            "id": "tr-condmix-1",
-            "vietnamese": "Nếu hôm qua bạn đi ngủ sớm thì sáng nay bạn đã không mệt mỏi như bây giờ.",
-            "hint": "If you had gone to bed early, you wouldn't feel so exhausted now",
-            "suggestedEnglish": "If you had gone to bed early yesterday, you wouldn't feel so exhausted right now.",
-            "targetGrammarPoint": "Mixed Conditionals"
+            "question": "If he had accepted the scholarship last year, he _____ in Cambridge right now.",
+            "explanation": "Điều kiện trong quá khứ (last year -> had accepted) dẫn đến kết quả đang tiếp diễn ở hiện tại (right now -> would be studying).",
+            "correctAnswer": 1
           }
         ]
-      },
-      "id": "81efe4ad-acb1-41cd-9281-950662af40ac",
-      "review_level": 0,
-      "next_review": "2026-10-26T09:32:43.312Z",
-      "created_at": "2026-10-26T09:32:43.312Z"
+      }
     },
     {
+      "id": "9553d96f-36d3-4310-9c86-086a3d8383d0",
       "title": "Đảo ngữ Not only... but also (Inversion)",
+      "content": "[Công thức]: Not only + Trợ động từ + S + V, but S + also + V...\n\n[Cách dùng]: Nhấn mạnh hai tính chất hoặc hai hành động cùng xảy ra (\"Không những... mà còn...\"). Khi đưa Not only lên đầu câu, mệnh đề đầu tiên bắt buộc phải đảo ngữ.\n\n[Lưu ý]: Lưu ý: Chỉ đảo ngữ ở mệnh đề \"Not only\". Mệnh đề \"but also\" giữ nguyên trật tự thông thường (S + also + V).",
+      "example": "Not only does she speak French fluently, but she also writes it beautifully.\n(Cô ấy không những nói tiếng Pháp trôi chảy mà còn viết rất đẹp.)\n\nNot only did they finish the project early, but they also saved 20% of the budget.\n(Họ không những hoàn thành dự án sớm mà còn tiết kiệm được 20% ngân sách.)",
+      "tags": [
+        "inversion",
+        "emphasis",
+        "writing-skills"
+      ],
+      "review_level": 0,
+      "next_review": "2026-10-27T10:18:40.449Z",
+      "created_at": "2026-10-26T10:18:06.912Z",
       "formula": "Not only + Trợ động từ + S + V, but S + also + V...",
       "explanation": "Nhấn mạnh hai tính chất hoặc hai hành động cùng xảy ra (\"Không những... mà còn...\"). Khi đưa Not only lên đầu câu, mệnh đề đầu tiên bắt buộc phải đảo ngữ.",
       "notes": "Lưu ý: Chỉ đảo ngữ ở mệnh đề \"Not only\". Mệnh đề \"but also\" giữ nguyên trật tự thông thường (S + also + V).",
-      "example": "Not only does she speak French fluently, but she also writes it beautifully.\n(Cô ấy không những nói tiếng Pháp trôi chảy mà còn viết rất đẹp.)\n\nNot only did they finish the project early, but they also saved 20% of the budget.\n(Họ không những hoàn thành dự án sớm mà còn tiết kiệm được 20% ngân sách.)",
       "examplesList": [
         {
           "english": "Not only does she speak French fluently, but she also writes it beautifully.",
@@ -1249,291 +1278,281 @@
           "vietnamese": "Họ không những hoàn thành dự án sớm mà còn tiết kiệm được 20% ngân sách."
         }
       ],
-      "content": "[Công thức]: Not only + Trợ động từ + S + V, but S + also + V...\n\n[Cách dùng]: Nhấn mạnh hai tính chất hoặc hai hành động cùng xảy ra (\"Không những... mà còn...\"). Khi đưa Not only lên đầu câu, mệnh đề đầu tiên bắt buộc phải đảo ngữ.\n\n[Lưu ý]: Lưu ý: Chỉ đảo ngữ ở mệnh đề \"Not only\". Mệnh đề \"but also\" giữ nguyên trật tự thông thường (S + also + V).",
-      "tags": [
-        "inversion",
-        "emphasis",
-        "writing-skills"
-      ],
       "exercises": {
+        "translation": [
+          {
+            "id": "tr-notonly-1",
+            "hint": "Not only is this application convenient, but it is also completely free...",
+            "vietnamese": "Ứng dụng này không những tiện lợi mà còn hoàn toàn miễn phí cho người dùng.",
+            "suggestedEnglish": "Not only is this app convenient, but it is also completely free for users.",
+            "targetGrammarPoint": "Inversion with Not only"
+          },
+          {
+            "id": "dce04882-4a5e-4cde-b98c-68fd26d5caed",
+            "hint": "Not only + did + S + V (cut); but S + also + V (increase); operating costs / salaries",
+            "vietnamese": "Không những công ty đã cắt giảm chi phí vận hành mà còn tăng lương cho nhân viên.",
+            "suggestedEnglish": "Not only did the company cut operating costs, but it also increased employee salaries.",
+            "targetGrammarPoint": "Đảo ngữ Not only... but also (Inversion)"
+          },
+          {
+            "id": "81812efe-5651-438e-8a6e-3ca336ca4579",
+            "hint": "Not only + did + S + V (complete); but S + also + V (exceed); ahead of schedule / KPI targets",
+            "vietnamese": "Không những nhóm đã hoàn thành dự án trước hạn mà còn vượt qua mọi chỉ tiêu KPI.",
+            "suggestedEnglish": "Not only did the team complete the project ahead of schedule, but it also exceeded all KPI targets.",
+            "targetGrammarPoint": "Đảo ngữ Not only... but also (Inversion)"
+          },
+          {
+            "id": "52581e69-597d-45c1-b6cd-2a7e11c4ab21",
+            "hint": "Not only + did + S + V (approve); but S + also + V (request); budget / detailed plan",
+            "vietnamese": "Không những giám đốc đã phê duyệt ngân sách mà còn yêu cầu một bản kế hoạch chi tiết hơn.",
+            "suggestedEnglish": "Not only did the director approve the budget, but he also requested a more detailed plan.",
+            "targetGrammarPoint": "Đảo ngữ Not only... but also (Inversion)"
+          },
+          {
+            "id": "b7ce03b0-54a1-470a-a4e5-76fad976d991",
+            "hint": "Not only + did + S + V (attract); but S + also + V (achieve); media attention / record sales",
+            "vietnamese": "Không những sản phẩm mới đã thu hút sự chú ý của giới truyền thông mà còn đạt doanh số kỷ lục trong tháng đầu tiên.",
+            "suggestedEnglish": "Not only did the new product attract media attention, but it also achieved record sales in its first month.",
+            "targetGrammarPoint": "Đảo ngữ Not only... but also (Inversion)"
+          },
+          {
+            "id": "9c9f9d6d-df50-44c8-a046-d67e2d348e3d",
+            "hint": "Not only + did + S + V (resolve); but S + also + V (upgrade); outage / security system",
+            "vietnamese": "Không những bộ phận IT đã khắc phục sự cố nhanh chóng mà còn nâng cấp toàn bộ hệ thống bảo mật.",
+            "suggestedEnglish": "Not only did the IT department resolve the outage quickly, but it also upgraded the entire security system.",
+            "targetGrammarPoint": "Đảo ngữ Not only... but also (Inversion)"
+          },
+          {
+            "id": "b715ffa3-7417-41ce-b86d-01fe180f9026",
+            "hint": "Not only + did + S + V (present); but S + also + V (handle); persuasively / tough questions",
+            "vietnamese": "Không những cô ấy đã thuyết trình thuyết phục mà còn xử lý mọi câu hỏi khó một cách tự tin.",
+            "suggestedEnglish": "Not only did she present persuasively, but she also handled every tough question confidently.",
+            "targetGrammarPoint": "Đảo ngữ Not only... but also (Inversion)"
+          },
+          {
+            "id": "382351cb-b6eb-428a-9362-cd0efcf6d86e",
+            "hint": "Not only + did + S + V (expand); but S + also + V (sign); strategic contracts",
+            "vietnamese": "Không những công ty đã mở rộng thị trường sang châu Á mà còn ký kết được ba hợp đồng chiến lược.",
+            "suggestedEnglish": "Not only did the company expand into Asian markets, but it also signed three strategic contracts.",
+            "targetGrammarPoint": "Đảo ngữ Not only... but also (Inversion)"
+          },
+          {
+            "id": "69504ad1-8260-4231-97e6-d7de3a10e0ba",
+            "hint": "Not only + did + S + V (report); but S + also + V (propose); timely / effective solution",
+            "vietnamese": "Không những nhân viên đã báo cáo vấn đề kịp thời mà còn đề xuất một giải pháp hiệu quả.",
+            "suggestedEnglish": "Not only did the employee report the issue in time, but he also proposed an effective solution.",
+            "targetGrammarPoint": "Đảo ngữ Not only... but also (Inversion)"
+          },
+          {
+            "id": "ffe5961b-2927-44d2-9822-5e99f2c1f399",
+            "hint": "Not only + did + S + V (attract); but S + also + V (receive); attendees / positive feedback",
+            "vietnamese": "Không những hội nghị đã thu hút hơn 500 người tham dự mà còn nhận được phản hồi tích cực từ các đối tác quốc tế.",
+            "suggestedEnglish": "Not only did the conference attract over 500 attendees, but it also received positive feedback from international partners.",
+            "targetGrammarPoint": "Đảo ngữ Not only... but also (Inversion)"
+          },
+          {
+            "id": "d7aceebd-ff8e-4ea4-bbe1-1525b9befc4d",
+            "hint": "Not only + did + S + V (minimize); but S + also + V (improve); financial risks / investment efficiency",
+            "vietnamese": "Không những chúng tôi đã giảm thiểu rủi ro tài chính mà còn cải thiện đáng kể hiệu quả đầu tư.",
+            "suggestedEnglish": "Not only did we minimize financial risks, but we also significantly improved investment efficiency.",
+            "targetGrammarPoint": "Đảo ngữ Not only... but also (Inversion)"
+          }
+        ],
         "multipleChoice": [
           {
             "id": "mc-notonly-1",
-            "question": "Not only _____ excellent design skills, but he also possesses strong leadership qualities.",
             "options": [
               "he has",
               "does he have",
               "has he had",
               "did he had"
             ],
-            "correctAnswer": 1,
-            "explanation": "Hiện tại đơn dùng trợ động từ \"does\" đưa lên trước chủ ngữ \"he\" (does he have)."
+            "question": "Not only _____ excellent design skills, but he also possesses strong leadership qualities.",
+            "explanation": "Hiện tại đơn dùng trợ động từ \"does\" đưa lên trước chủ ngữ \"he\" (does he have).",
+            "correctAnswer": 1
           },
           {
             "id": "7e7a7c49-a8bb-44e3-b085-7fb6927c44b3",
-            "question": "Not only ______ the new policy, but the board also implemented it without consulting the staff.",
             "options": [
               "the CEO announced",
               "did the CEO announce",
               "the CEO did announce",
               "announced the CEO"
             ],
-            "correctAnswer": 1,
-            "explanation": "Khi 'Not only' đứng đầu câu, mệnh đề đầu tiên bắt buộc đảo ngữ: trợ động từ đứng trước chủ ngữ. Ở thì quá khứ đơn, dùng trợ động từ 'did' → 'did the CEO announce'. Phương án A thiếu đảo ngữ; C sai trật tự (trợ động từ phải đứng trước chủ ngữ); D đảo cả động từ chính, sai vì chỉ trợ động từ mới đảo."
+            "question": "Not only ______ the new policy, but the board also implemented it without consulting the staff.",
+            "explanation": "Khi 'Not only' đứng đầu câu, mệnh đề đầu tiên bắt buộc đảo ngữ: trợ động từ đứng trước chủ ngữ. Ở thì quá khứ đơn, dùng trợ động từ 'did' → 'did the CEO announce'. Phương án A thiếu đảo ngữ; C sai trật tự (trợ động từ phải đứng trước chủ ngữ); D đảo cả động từ chính, sai vì chỉ trợ động từ mới đảo.",
+            "correctAnswer": 1
           },
           {
             "id": "78cb2cfb-30b8-411d-88fb-bfd97f3d2c33",
-            "question": "Not only ______ the report late, but he also forgot to attach the supporting data.",
             "options": [
               "he submitted",
               "did he submit",
               "he did submit",
               "submitted he"
             ],
-            "correctAnswer": 1,
-            "explanation": "Cấu trúc đảo ngữ với 'Not only' ở đầu câu: 'Not only + trợ động từ + S + V'. Thì quá khứ đơn dùng 'did' → 'did he submit'. A không đảo ngữ; C đặt trợ động từ sau chủ ngữ (sai); D đảo động từ chính thay vì trợ động từ."
+            "question": "Not only ______ the report late, but he also forgot to attach the supporting data.",
+            "explanation": "Cấu trúc đảo ngữ với 'Not only' ở đầu câu: 'Not only + trợ động từ + S + V'. Thì quá khứ đơn dùng 'did' → 'did he submit'. A không đảo ngữ; C đặt trợ động từ sau chủ ngữ (sai); D đảo động từ chính thay vì trợ động từ.",
+            "correctAnswer": 1
           },
           {
             "id": "8d3e51b2-48f2-4307-b637-d7c0a8345931",
-            "question": "Not only ______ the deadline, but the team also delivered outstanding quality.",
             "options": [
               "they met",
               "did they meet",
               "they did meet",
               "met they"
             ],
-            "correctAnswer": 1,
-            "explanation": "Mệnh đề đầu sau 'Not only' phải đảo ngữ với trợ động từ. Quá khứ đơn → 'did they meet'. B đúng. A thiếu đảo ngữ; C sai vị trí trợ động từ; D đảo động từ chính, không đúng quy tắc."
+            "question": "Not only ______ the deadline, but the team also delivered outstanding quality.",
+            "explanation": "Mệnh đề đầu sau 'Not only' phải đảo ngữ với trợ động từ. Quá khứ đơn → 'did they meet'. B đúng. A thiếu đảo ngữ; C sai vị trí trợ động từ; D đảo động từ chính, không đúng quy tắc.",
+            "correctAnswer": 1
           },
           {
             "id": "ebf445d9-e634-462a-95cf-9ebe22785bc1",
-            "question": "Not only ______ to the meeting, but she also presented the entire quarterly strategy.",
             "options": [
               "she came",
               "did she come",
               "she did come",
               "came she"
             ],
-            "correctAnswer": 1,
-            "explanation": "Đảo ngữ với 'Not only' ở đầu câu: trợ động từ 'did' + chủ ngữ + động từ nguyên mẫu 'come' → 'did she come'. B đúng. A không đảo ngữ; C sai trật tự; D đảo động từ chính."
+            "question": "Not only ______ to the meeting, but she also presented the entire quarterly strategy.",
+            "explanation": "Đảo ngữ với 'Not only' ở đầu câu: trợ động từ 'did' + chủ ngữ + động từ nguyên mẫu 'come' → 'did she come'. B đúng. A không đảo ngữ; C sai trật tự; D đảo động từ chính.",
+            "correctAnswer": 1
           },
           {
             "id": "ab8fc953-dd3b-4ff3-a42e-824bcc8d99e2",
-            "question": "Not only ______ the budget, but the department also increased its output by 20%.",
             "options": [
               "the manager cut",
               "did the manager cut",
               "the manager did cut",
               "cut the manager"
             ],
-            "correctAnswer": 1,
-            "explanation": "Sau 'Not only' đầu câu, cần đảo ngữ trợ động từ. Quá khứ đơn → 'did the manager cut'. B đúng. A thiếu đảo ngữ; C sai vị trí; D đảo động từ chính."
+            "question": "Not only ______ the budget, but the department also increased its output by 20%.",
+            "explanation": "Sau 'Not only' đầu câu, cần đảo ngữ trợ động từ. Quá khứ đơn → 'did the manager cut'. B đúng. A thiếu đảo ngữ; C sai vị trí; D đảo động từ chính.",
+            "correctAnswer": 1
           },
           {
             "id": "a6cecab1-0959-4002-99c2-b8036ff94197",
-            "question": "Not only ______ the risks, but the company also devised a contingency plan.",
             "options": [
               "they identified",
               "did they identify",
               "they did identify",
               "identified they"
             ],
-            "correctAnswer": 1,
-            "explanation": "Cấu trúc đảo ngữ: 'Not only + did + S + V'. Động từ 'identify' ở dạng nguyên mẫu sau 'did' → 'did they identify'. B đúng. A không đảo ngữ; C sai trật tự; D đảo động từ chính."
+            "question": "Not only ______ the risks, but the company also devised a contingency plan.",
+            "explanation": "Cấu trúc đảo ngữ: 'Not only + did + S + V'. Động từ 'identify' ở dạng nguyên mẫu sau 'did' → 'did they identify'. B đúng. A không đảo ngữ; C sai trật tự; D đảo động từ chính.",
+            "correctAnswer": 1
           },
           {
             "id": "535bc3e2-e3c5-49b1-afe5-9507cae28fb7",
-            "question": "Not only ______ the customer's complaint, but the support team also offered a full refund.",
             "options": [
               "they acknowledged",
               "did they acknowledge",
               "they did acknowledge",
               "acknowledged they"
             ],
-            "correctAnswer": 1,
-            "explanation": "Đảo ngữ với 'Not only' đầu câu dùng trợ động từ 'did' ở quá khứ đơn → 'did they acknowledge'. B đúng. A thiếu đảo ngữ; C sai trật tự; D đảo động từ chính."
+            "question": "Not only ______ the customer's complaint, but the support team also offered a full refund.",
+            "explanation": "Đảo ngữ với 'Not only' đầu câu dùng trợ động từ 'did' ở quá khứ đơn → 'did they acknowledge'. B đúng. A thiếu đảo ngữ; C sai trật tự; D đảo động từ chính.",
+            "correctAnswer": 1
           },
           {
             "id": "79a67021-c739-429f-9ed5-57880137d2bc",
-            "question": "Not only ______ the new software, but the IT team also trained all employees on it.",
             "options": [
               "they installed",
               "did they install",
               "they did install",
               "installed they"
             ],
-            "correctAnswer": 1,
-            "explanation": "Sau 'Not only' đầu câu, mệnh đề đầu đảo ngữ: 'did they install'. B đúng. A không đảo ngữ; C sai vị trí trợ động từ; D đảo động từ chính."
+            "question": "Not only ______ the new software, but the IT team also trained all employees on it.",
+            "explanation": "Sau 'Not only' đầu câu, mệnh đề đầu đảo ngữ: 'did they install'. B đúng. A không đảo ngữ; C sai vị trí trợ động từ; D đảo động từ chính.",
+            "correctAnswer": 1
           },
           {
             "id": "d3993db2-0477-4bc1-a256-0c6db738a44a",
-            "question": "Not only ______ the presentation, but he also answered every question confidently.",
             "options": [
               "he prepared",
               "did he prepare",
               "he did prepare",
               "prepared he"
             ],
-            "correctAnswer": 1,
-            "explanation": "Cấu trúc đảo ngữ: 'Not only + did + S + V'. Quá khứ đơn → 'did he prepare'. B đúng. A thiếu đảo ngữ; C sai trật tự; D đảo động từ chính."
+            "question": "Not only ______ the presentation, but he also answered every question confidently.",
+            "explanation": "Cấu trúc đảo ngữ: 'Not only + did + S + V'. Quá khứ đơn → 'did he prepare'. B đúng. A thiếu đảo ngữ; C sai trật tự; D đảo động từ chính.",
+            "correctAnswer": 1
           },
           {
             "id": "800ead53-b5cf-45a2-8006-f6b67b5ce705",
-            "question": "Not only ______ the audit, but the firm also published the results transparently.",
             "options": [
               "they passed",
               "did they pass",
               "they did pass",
               "passed they"
             ],
-            "correctAnswer": 1,
-            "explanation": "Sau 'Not only' đầu câu, trợ động từ 'did' đứng trước chủ ngữ → 'did they pass'. B đúng. A không đảo ngữ; C sai vị trí; D đảo động từ chính."
+            "question": "Not only ______ the audit, but the firm also published the results transparently.",
+            "explanation": "Sau 'Not only' đầu câu, trợ động từ 'did' đứng trước chủ ngữ → 'did they pass'. B đúng. A không đảo ngữ; C sai vị trí; D đảo động từ chính.",
+            "correctAnswer": 1
           },
           {
             "id": "84563268-a832-408e-b5f8-1e0a9336c641",
-            "question": "Not only ______ the merger, but the board also restructured the entire management team.",
             "options": [
               "they approved",
               "did they approve",
               "they did approve",
               "approved they"
             ],
-            "correctAnswer": 1,
-            "explanation": "Đảo ngữ với 'Not only': 'did they approve'. B đúng. A thiếu đảo ngữ; C sai trật tự; D đảo động từ chính."
+            "question": "Not only ______ the merger, but the board also restructured the entire management team.",
+            "explanation": "Đảo ngữ với 'Not only': 'did they approve'. B đúng. A thiếu đảo ngữ; C sai trật tự; D đảo động từ chính.",
+            "correctAnswer": 1
           },
           {
             "id": "a7019bf4-2f93-47c0-96c1-a8a57f91fad9",
-            "question": "Not only ______ the safety protocol, but the staff also reported the incident immediately.",
             "options": [
               "they followed",
               "did they follow",
               "they did follow",
               "followed they"
             ],
-            "correctAnswer": 1,
-            "explanation": "Cấu trúc: 'Not only + did + S + V'. Quá khứ đơn → 'did they follow'. B đúng. A không đảo ngữ; C sai trật tự; D đảo động từ chính."
+            "question": "Not only ______ the safety protocol, but the staff also reported the incident immediately.",
+            "explanation": "Cấu trúc: 'Not only + did + S + V'. Quá khứ đơn → 'did they follow'. B đúng. A không đảo ngữ; C sai trật tự; D đảo động từ chính.",
+            "correctAnswer": 1
           },
           {
             "id": "29209357-c3d5-438a-934c-61fcb7fd192f",
-            "question": "Not only ______ the client's needs, but the agency also exceeded expectations.",
             "options": [
               "they understood",
               "did they understand",
               "they did understand",
               "understood they"
             ],
-            "correctAnswer": 1,
-            "explanation": "Sau 'Not only' đầu câu, cần đảo ngữ trợ động từ: 'did they understand'. B đúng. A thiếu đảo ngữ; C sai vị trí; D đảo động từ chính."
+            "question": "Not only ______ the client's needs, but the agency also exceeded expectations.",
+            "explanation": "Sau 'Not only' đầu câu, cần đảo ngữ trợ động từ: 'did they understand'. B đúng. A thiếu đảo ngữ; C sai vị trí; D đảo động từ chính.",
+            "correctAnswer": 1
           },
           {
             "id": "22937b64-011c-4627-b57a-ee7bbe810a0e",
-            "question": "Not only ______ the error, but the engineer also documented the fix thoroughly.",
             "options": [
               "he detected",
               "did he detect",
               "he did detect",
               "detected he"
             ],
-            "correctAnswer": 1,
-            "explanation": "Đảo ngữ với 'Not only': 'did he detect'. B đúng. A không đảo ngữ; C sai trật tự; D đảo động từ chính."
+            "question": "Not only ______ the error, but the engineer also documented the fix thoroughly.",
+            "explanation": "Đảo ngữ với 'Not only': 'did he detect'. B đúng. A không đảo ngữ; C sai trật tự; D đảo động từ chính.",
+            "correctAnswer": 1
           },
           {
             "id": "dc4b7817-3e36-4a2d-945e-fda4dac6e3ad",
-            "question": "Not only ______ the training, but the employees also applied the new skills immediately.",
             "options": [
               "they completed",
               "did they complete",
               "they did complete",
               "completed they"
             ],
-            "correctAnswer": 1,
-            "explanation": "Cấu trúc đảo ngữ: 'Not only + did + S + V'. Quá khứ đơn → 'did they complete'. B đúng. A thiếu đảo ngữ; C sai trật tự; D đảo động từ chính."
-          }
-        ],
-        "translation": [
-          {
-            "id": "tr-notonly-1",
-            "vietnamese": "Ứng dụng này không những tiện lợi mà còn hoàn toàn miễn phí cho người dùng.",
-            "hint": "Not only is this application convenient, but it is also completely free...",
-            "suggestedEnglish": "Not only is this app convenient, but it is also completely free for users.",
-            "targetGrammarPoint": "Inversion with Not only"
-          },
-          {
-            "id": "dce04882-4a5e-4cde-b98c-68fd26d5caed",
-            "vietnamese": "Không những công ty đã cắt giảm chi phí vận hành mà còn tăng lương cho nhân viên.",
-            "hint": "Not only + did + S + V (cut); but S + also + V (increase); operating costs / salaries",
-            "suggestedEnglish": "Not only did the company cut operating costs, but it also increased employee salaries.",
-            "targetGrammarPoint": "Đảo ngữ Not only... but also (Inversion)"
-          },
-          {
-            "id": "81812efe-5651-438e-8a6e-3ca336ca4579",
-            "vietnamese": "Không những nhóm đã hoàn thành dự án trước hạn mà còn vượt qua mọi chỉ tiêu KPI.",
-            "hint": "Not only + did + S + V (complete); but S + also + V (exceed); ahead of schedule / KPI targets",
-            "suggestedEnglish": "Not only did the team complete the project ahead of schedule, but it also exceeded all KPI targets.",
-            "targetGrammarPoint": "Đảo ngữ Not only... but also (Inversion)"
-          },
-          {
-            "id": "52581e69-597d-45c1-b6cd-2a7e11c4ab21",
-            "vietnamese": "Không những giám đốc đã phê duyệt ngân sách mà còn yêu cầu một bản kế hoạch chi tiết hơn.",
-            "hint": "Not only + did + S + V (approve); but S + also + V (request); budget / detailed plan",
-            "suggestedEnglish": "Not only did the director approve the budget, but he also requested a more detailed plan.",
-            "targetGrammarPoint": "Đảo ngữ Not only... but also (Inversion)"
-          },
-          {
-            "id": "b7ce03b0-54a1-470a-a4e5-76fad976d991",
-            "vietnamese": "Không những sản phẩm mới đã thu hút sự chú ý của giới truyền thông mà còn đạt doanh số kỷ lục trong tháng đầu tiên.",
-            "hint": "Not only + did + S + V (attract); but S + also + V (achieve); media attention / record sales",
-            "suggestedEnglish": "Not only did the new product attract media attention, but it also achieved record sales in its first month.",
-            "targetGrammarPoint": "Đảo ngữ Not only... but also (Inversion)"
-          },
-          {
-            "id": "9c9f9d6d-df50-44c8-a046-d67e2d348e3d",
-            "vietnamese": "Không những bộ phận IT đã khắc phục sự cố nhanh chóng mà còn nâng cấp toàn bộ hệ thống bảo mật.",
-            "hint": "Not only + did + S + V (resolve); but S + also + V (upgrade); outage / security system",
-            "suggestedEnglish": "Not only did the IT department resolve the outage quickly, but it also upgraded the entire security system.",
-            "targetGrammarPoint": "Đảo ngữ Not only... but also (Inversion)"
-          },
-          {
-            "id": "b715ffa3-7417-41ce-b86d-01fe180f9026",
-            "vietnamese": "Không những cô ấy đã thuyết trình thuyết phục mà còn xử lý mọi câu hỏi khó một cách tự tin.",
-            "hint": "Not only + did + S + V (present); but S + also + V (handle); persuasively / tough questions",
-            "suggestedEnglish": "Not only did she present persuasively, but she also handled every tough question confidently.",
-            "targetGrammarPoint": "Đảo ngữ Not only... but also (Inversion)"
-          },
-          {
-            "id": "382351cb-b6eb-428a-9362-cd0efcf6d86e",
-            "vietnamese": "Không những công ty đã mở rộng thị trường sang châu Á mà còn ký kết được ba hợp đồng chiến lược.",
-            "hint": "Not only + did + S + V (expand); but S + also + V (sign); strategic contracts",
-            "suggestedEnglish": "Not only did the company expand into Asian markets, but it also signed three strategic contracts.",
-            "targetGrammarPoint": "Đảo ngữ Not only... but also (Inversion)"
-          },
-          {
-            "id": "69504ad1-8260-4231-97e6-d7de3a10e0ba",
-            "vietnamese": "Không những nhân viên đã báo cáo vấn đề kịp thời mà còn đề xuất một giải pháp hiệu quả.",
-            "hint": "Not only + did + S + V (report); but S + also + V (propose); timely / effective solution",
-            "suggestedEnglish": "Not only did the employee report the issue in time, but he also proposed an effective solution.",
-            "targetGrammarPoint": "Đảo ngữ Not only... but also (Inversion)"
-          },
-          {
-            "id": "ffe5961b-2927-44d2-9822-5e99f2c1f399",
-            "vietnamese": "Không những hội nghị đã thu hút hơn 500 người tham dự mà còn nhận được phản hồi tích cực từ các đối tác quốc tế.",
-            "hint": "Not only + did + S + V (attract); but S + also + V (receive); attendees / positive feedback",
-            "suggestedEnglish": "Not only did the conference attract over 500 attendees, but it also received positive feedback from international partners.",
-            "targetGrammarPoint": "Đảo ngữ Not only... but also (Inversion)"
-          },
-          {
-            "id": "d7aceebd-ff8e-4ea4-bbe1-1525b9befc4d",
-            "vietnamese": "Không những chúng tôi đã giảm thiểu rủi ro tài chính mà còn cải thiện đáng kể hiệu quả đầu tư.",
-            "hint": "Not only + did + S + V (minimize); but S + also + V (improve); financial risks / investment efficiency",
-            "suggestedEnglish": "Not only did we minimize financial risks, but we also significantly improved investment efficiency.",
-            "targetGrammarPoint": "Đảo ngữ Not only... but also (Inversion)"
+            "question": "Not only ______ the training, but the employees also applied the new skills immediately.",
+            "explanation": "Cấu trúc đảo ngữ: 'Not only + did + S + V'. Quá khứ đơn → 'did they complete'. B đúng. A thiếu đảo ngữ; C sai trật tự; D đảo động từ chính.",
+            "correctAnswer": 1
           }
         ]
       },
-      "id": "9553d96f-36d3-4310-9c86-086a3d8383d0",
-      "review_level": 0,
-      "next_review": "2026-10-27T10:18:40.449Z",
-      "created_at": "2026-10-26T10:18:06.912Z",
       "quiz_mistake_ids": [
         "7e7a7c49-a8bb-44e3-b085-7fb6927c44b3"
       ],
@@ -1542,11 +1561,22 @@
       "last_practiced_at": "2026-10-26T10:18:40.449Z"
     },
     {
+      "id": "ad95f5ce-0590-4bb9-a118-e955474241f7",
       "title": "Phỏng đoán quá khứ (Must / Can't / Should have V3)",
+      "content": "[Công thức]: Chắc chắn đúng: Must have + V3/ed | Chắc chắn không thể: Can't/Couldn't have + V3/ed | Đáng lẽ nên: Should have + V3/ed\n\n[Cách dùng]: Dùng các trợ động từ khuyết thiếu kết hợp với \"have + V3/ed\" để suy đoán logic hoặc tiếc nuối về một sự việc trong quá khứ dựa trên bằng chứng hiện tại.\n\n[Lưu ý]: Không bao giờ dùng \"mustn't have V3\" để suy đoán điều không xảy ra trong quá khứ. Suy đoán phủ định bắt buộc phải dùng \"can't have + V3\" hoặc \"couldn't have + V3\".",
+      "example": "The ground is wet; it must have rained heavily last night.\n(Mặt đất ướt sũng; đêm qua chắc chắn trời đã mưa rất to.)\n\nYou should have phoned me to let me know you would be late.\n(Lẽ ra bạn nên gọi điện báo cho tôi biết là bạn sẽ đến muộn - nhưng thực tế bạn đã không gọi.)",
+      "tags": [
+        "modals",
+        "past-deduction",
+        "b2-grammar",
+        "speaking-ielts"
+      ],
+      "review_level": 0,
+      "next_review": "2026-10-26T16:42:08.849Z",
+      "created_at": "2026-10-26T16:42:08.849Z",
       "formula": "Chắc chắn đúng: Must have + V3/ed | Chắc chắn không thể: Can't/Couldn't have + V3/ed | Đáng lẽ nên: Should have + V3/ed",
       "explanation": "Dùng các trợ động từ khuyết thiếu kết hợp với \"have + V3/ed\" để suy đoán logic hoặc tiếc nuối về một sự việc trong quá khứ dựa trên bằng chứng hiện tại.",
       "notes": "Không bao giờ dùng \"mustn't have V3\" để suy đoán điều không xảy ra trong quá khứ. Suy đoán phủ định bắt buộc phải dùng \"can't have + V3\" hoặc \"couldn't have + V3\".",
-      "example": "The ground is wet; it must have rained heavily last night.\n(Mặt đất ướt sũng; đêm qua chắc chắn trời đã mưa rất to.)\n\nYou should have phoned me to let me know you would be late.\n(Lẽ ra bạn nên gọi điện báo cho tôi biết là bạn sẽ đến muộn - nhưng thực tế bạn đã không gọi.)",
       "examplesList": [
         {
           "english": "The ground is wet; it must have rained heavily last night.",
@@ -1557,123 +1587,112 @@
           "vietnamese": "Lẽ ra bạn nên gọi điện báo cho tôi biết là bạn sẽ đến muộn."
         }
       ],
-      "content": "[Công thức]: Chắc chắn đúng: Must have + V3/ed | Chắc chắn không thể: Can't/Couldn't have + V3/ed | Đáng lẽ nên: Should have + V3/ed\n\n[Cách dùng]: Dùng các trợ động từ khuyết thiếu kết hợp với \"have + V3/ed\" để suy đoán logic hoặc tiếc nuối về một sự việc trong quá khứ dựa trên bằng chứng hiện tại.\n\n[Lưu ý]: Không bao giờ dùng \"mustn't have V3\" để suy đoán điều không xảy ra trong quá khứ. Suy đoán phủ định bắt buộc phải dùng \"can't have + V3\" hoặc \"couldn't have + V3\".",
-      "tags": [
-        "modals",
-        "past-deduction",
-        "b2-grammar",
-        "speaking-ielts"
-      ],
       "exercises": {
+        "translation": [
+          {
+            "id": "tr-modded-1",
+            "hint": "He couldn't have seen me yesterday because I was abroad.",
+            "vietnamese": "Anh ấy không thể nào đã nhìn thấy tôi hôm qua vì tôi đang ở nước ngoài.",
+            "suggestedEnglish": "He can't have seen me yesterday because I was abroad.",
+            "targetGrammarPoint": "Can't have V3 (Past Deduction)"
+          },
+          {
+            "id": "684a304c-199c-436d-946c-76472554270d",
+            "hint": "Dùng 'must have + V3/ed' để diễn tả suy đoán chắc chắn dựa trên bằng chứng (khách hàng rời đi không nói gì). Từ vựng: disappointed (thất vọng), proposal (đề xuất).",
+            "vietnamese": "Khách hàng đã rời cuộc họp mà không nói một lời nào. Chắc hẳn anh ấy đã rất thất vọng với đề xuất của chúng ta.",
+            "suggestedEnglish": "The client left the meeting without saying a word. He must have been very disappointed with our proposal.",
+            "targetGrammarPoint": "Phỏng đoán quá khứ (Must / Can't / Should have V3)"
+          },
+          {
+            "id": "46f50794-594a-4f81-92a0-071d57de0ee1",
+            "hint": "Dùng 'should have + V3/ed' để diễn tả sự tiếc nuối về một việc đáng lẽ nên làm trong quá khứ. Từ vựng: review carefully (kiểm tra kỹ), term (điều khoản), disadvantageous (bất lợi).",
+            "vietnamese": "Đáng lẽ chúng ta nên kiểm tra kỹ hợp đồng trước khi ký; bây giờ có một điều khoản bất lợi mà chúng ta không thể thay đổi.",
+            "suggestedEnglish": "We should have reviewed the contract carefully before signing it; now there is a disadvantageous term that we cannot change.",
+            "targetGrammarPoint": "Phỏng đoán quá khứ (Must / Can't / Should have V3)"
+          },
+          {
+            "id": "59a7ea18-8812-48be-b395-74410387eaff",
+            "hint": "Dùng 'can't have + V3/ed' để diễn tả suy đoán chắc chắn không thể xảy ra trong quá khứ dựa trên bằng chứng. Từ vựng: abroad (ở nước ngoài), attend (tham dự).",
+            "vietnamese": "Cô ấy đã ở nước ngoài cả tuần trước, vì vậy cô ấy chắc chắn không thể tham dự cuộc họp đó.",
+            "suggestedEnglish": "She was abroad all last week, so she can't have attended that meeting.",
+            "targetGrammarPoint": "Phỏng đoán quá khứ (Must / Can't / Should have V3)"
+          }
+        ],
         "multipleChoice": [
           {
             "id": "mc-modded-1",
-            "question": "Mark is usually punctual. He _____ in an unexpected traffic jam on the freeway.",
             "options": [
               "must get caught",
               "must have been caught",
               "should have caught",
               "can't have been caught"
             ],
-            "correctAnswer": 1,
-            "explanation": "Suy đoán quá khứ có căn cứ hợp lý: \"chắc chắn anh ấy đã bị kẹt xe\" -> must have been caught (dạng bị động)."
+            "question": "Mark is usually punctual. He _____ in an unexpected traffic jam on the freeway.",
+            "explanation": "Suy đoán quá khứ có căn cứ hợp lý: \"chắc chắn anh ấy đã bị kẹt xe\" -> must have been caught (dạng bị động).",
+            "correctAnswer": 1
           },
           {
             "id": "9aa3f92a-ca3e-4d08-8f73-ef5b7e4b7c2b",
-            "question": "The client's feedback was extremely positive, and they immediately signed the contract. The presentation ______ very convincing.",
             "options": [
               "must be",
               "must have been",
               "should have been",
               "can't have been"
             ],
-            "correctAnswer": 1,
-            "explanation": "Đáp án đúng là 'must have been' vì dựa trên bằng chứng hiện tại (phản hồi tích cực và ký hợp đồng ngay), ta suy đoán chắc chắn rằng bài thuyết trình đã rất thuyết phục trong quá khứ. 'Must be' là hiện tại, không phù hợp. 'Should have been' nghĩa là đáng lẽ nên (nhưng có thể đã không), không khớp với ngữ cảnh chắc chắn. 'Can't have been' là chắc chắn không thể, trái nghĩa."
+            "question": "The client's feedback was extremely positive, and they immediately signed the contract. The presentation ______ very convincing.",
+            "explanation": "Đáp án đúng là 'must have been' vì dựa trên bằng chứng hiện tại (phản hồi tích cực và ký hợp đồng ngay), ta suy đoán chắc chắn rằng bài thuyết trình đã rất thuyết phục trong quá khứ. 'Must be' là hiện tại, không phù hợp. 'Should have been' nghĩa là đáng lẽ nên (nhưng có thể đã không), không khớp với ngữ cảnh chắc chắn. 'Can't have been' là chắc chắn không thể, trái nghĩa.",
+            "correctAnswer": 1
           },
           {
             "id": "f0346b39-2526-4ecd-b00e-244ca3b3b868",
-            "question": "The report is due tomorrow, but John hasn't started working on it yet. He ______ about the deadline.",
             "options": [
               "must forget",
               "must have forgotten",
               "should have forgotten",
               "can't have forgotten"
             ],
-            "correctAnswer": 1,
-            "explanation": "Chọn 'must have forgotten' vì có bằng chứng hiện tại (báo cáo đến hạn mà John chưa làm) dẫn đến suy đoán chắc chắn rằng anh ấy đã quên hạn chót trong quá khứ. 'Must forget' là hiện tại. 'Should have forgotten' là đáng lẽ nên quên (vô lý). 'Can't have forgotten' là chắc chắn không thể quên, không hợp lý với ngữ cảnh."
+            "question": "The report is due tomorrow, but John hasn't started working on it yet. He ______ about the deadline.",
+            "explanation": "Chọn 'must have forgotten' vì có bằng chứng hiện tại (báo cáo đến hạn mà John chưa làm) dẫn đến suy đoán chắc chắn rằng anh ấy đã quên hạn chót trong quá khứ. 'Must forget' là hiện tại. 'Should have forgotten' là đáng lẽ nên quên (vô lý). 'Can't have forgotten' là chắc chắn không thể quên, không hợp lý với ngữ cảnh.",
+            "correctAnswer": 1
           },
           {
             "id": "e4b42064-c81e-4564-9f48-10c64b9b913c",
-            "question": "The team ______ the new software before launching it; now they are dealing with multiple bugs and customer complaints.",
             "options": [
               "must have tested",
               "can't have tested",
               "should have tested",
               "shouldn't have tested"
             ],
-            "correctAnswer": 2,
-            "explanation": "Đáp án là 'should have tested' vì diễn tả sự tiếc nuối: đáng lẽ nhóm đã nên kiểm thử phần mềm trước khi ra mắt, nhưng họ đã không làm, dẫn đến hậu quả hiện tại. 'Must have tested' là chắc chắn đã kiểm thử (trái với thực tế). 'Can't have tested' là chắc chắn không thể kiểm thử (không diễn tả tiếc nuối). 'Shouldn't have tested' là đáng lẽ không nên kiểm thử (sai nghĩa)."
+            "question": "The team ______ the new software before launching it; now they are dealing with multiple bugs and customer complaints.",
+            "explanation": "Đáp án là 'should have tested' vì diễn tả sự tiếc nuối: đáng lẽ nhóm đã nên kiểm thử phần mềm trước khi ra mắt, nhưng họ đã không làm, dẫn đến hậu quả hiện tại. 'Must have tested' là chắc chắn đã kiểm thử (trái với thực tế). 'Can't have tested' là chắc chắn không thể kiểm thử (không diễn tả tiếc nuối). 'Shouldn't have tested' là đáng lẽ không nên kiểm thử (sai nghĩa).",
+            "correctAnswer": 2
           },
           {
             "id": "653a6c43-b904-406f-8f3f-860b5324b821",
-            "question": "The manager was in a meeting all morning, so she ______ the email you sent at 10 AM.",
             "options": [
               "must have read",
               "can't have read",
               "should have read",
               "could have read"
             ],
-            "correctAnswer": 1,
-            "explanation": "Chọn 'can't have read' vì có bằng chứng chắc chắn (quản lý họp cả buổi sáng) dẫn đến suy đoán rằng cô ấy chắc chắn không thể đã đọc email lúc 10 giờ. 'Must have read' là chắc chắn đã đọc (trái ngược). 'Should have read' là đáng lẽ nên đọc (không phù hợp vì không phải tiếc nuối). 'Could have read' là có thể đã đọc (không diễn tả sự chắc chắn không thể)."
+            "question": "The manager was in a meeting all morning, so she ______ the email you sent at 10 AM.",
+            "explanation": "Chọn 'can't have read' vì có bằng chứng chắc chắn (quản lý họp cả buổi sáng) dẫn đến suy đoán rằng cô ấy chắc chắn không thể đã đọc email lúc 10 giờ. 'Must have read' là chắc chắn đã đọc (trái ngược). 'Should have read' là đáng lẽ nên đọc (không phù hợp vì không phải tiếc nuối). 'Could have read' là có thể đã đọc (không diễn tả sự chắc chắn không thể).",
+            "correctAnswer": 1
           },
           {
             "id": "ee257767-dc64-40c8-96ee-db812d3dd353",
-            "question": "The figures in the quarterly report are inconsistent. The accounting department ______ a mistake in the calculations.",
             "options": [
               "must have made",
               "can't have made",
               "should have made",
               "shouldn't have made"
             ],
-            "correctAnswer": 0,
-            "explanation": "Đáp án là 'must have made' vì dựa trên bằng chứng hiện tại (số liệu không nhất quán), ta suy đoán chắc chắn rằng phòng kế toán đã mắc lỗi trong tính toán. 'Can't have made' là chắc chắn không thể mắc lỗi (trái nghĩa). 'Should have made' là đáng lẽ nên mắc lỗi (vô lý). 'Shouldn't have made' là đáng lẽ không nên mắc lỗi (không diễn tả suy đoán chắc chắn)."
-          }
-        ],
-        "translation": [
-          {
-            "id": "tr-modded-1",
-            "vietnamese": "Anh ấy không thể nào đã nhìn thấy tôi hôm qua vì tôi đang ở nước ngoài.",
-            "hint": "He couldn't have seen me yesterday because I was abroad.",
-            "suggestedEnglish": "He can't have seen me yesterday because I was abroad.",
-            "targetGrammarPoint": "Can't have V3 (Past Deduction)"
-          },
-          {
-            "id": "684a304c-199c-436d-946c-76472554270d",
-            "vietnamese": "Khách hàng đã rời cuộc họp mà không nói một lời nào. Chắc hẳn anh ấy đã rất thất vọng với đề xuất của chúng ta.",
-            "hint": "Dùng 'must have + V3/ed' để diễn tả suy đoán chắc chắn dựa trên bằng chứng (khách hàng rời đi không nói gì). Từ vựng: disappointed (thất vọng), proposal (đề xuất).",
-            "suggestedEnglish": "The client left the meeting without saying a word. He must have been very disappointed with our proposal.",
-            "targetGrammarPoint": "Phỏng đoán quá khứ (Must / Can't / Should have V3)"
-          },
-          {
-            "id": "46f50794-594a-4f81-92a0-071d57de0ee1",
-            "vietnamese": "Đáng lẽ chúng ta nên kiểm tra kỹ hợp đồng trước khi ký; bây giờ có một điều khoản bất lợi mà chúng ta không thể thay đổi.",
-            "hint": "Dùng 'should have + V3/ed' để diễn tả sự tiếc nuối về một việc đáng lẽ nên làm trong quá khứ. Từ vựng: review carefully (kiểm tra kỹ), term (điều khoản), disadvantageous (bất lợi).",
-            "suggestedEnglish": "We should have reviewed the contract carefully before signing it; now there is a disadvantageous term that we cannot change.",
-            "targetGrammarPoint": "Phỏng đoán quá khứ (Must / Can't / Should have V3)"
-          },
-          {
-            "id": "59a7ea18-8812-48be-b395-74410387eaff",
-            "vietnamese": "Cô ấy đã ở nước ngoài cả tuần trước, vì vậy cô ấy chắc chắn không thể tham dự cuộc họp đó.",
-            "hint": "Dùng 'can't have + V3/ed' để diễn tả suy đoán chắc chắn không thể xảy ra trong quá khứ dựa trên bằng chứng. Từ vựng: abroad (ở nước ngoài), attend (tham dự).",
-            "suggestedEnglish": "She was abroad all last week, so she can't have attended that meeting.",
-            "targetGrammarPoint": "Phỏng đoán quá khứ (Must / Can't / Should have V3)"
+            "question": "The figures in the quarterly report are inconsistent. The accounting department ______ a mistake in the calculations.",
+            "explanation": "Đáp án là 'must have made' vì dựa trên bằng chứng hiện tại (số liệu không nhất quán), ta suy đoán chắc chắn rằng phòng kế toán đã mắc lỗi trong tính toán. 'Can't have made' là chắc chắn không thể mắc lỗi (trái nghĩa). 'Should have made' là đáng lẽ nên mắc lỗi (vô lý). 'Shouldn't have made' là đáng lẽ không nên mắc lỗi (không diễn tả suy đoán chắc chắn).",
+            "correctAnswer": 0
           }
         ]
-      },
-      "id": "ad95f5ce-0590-4bb9-a118-e955474241f7",
-      "review_level": 0,
-      "next_review": "2026-10-26T16:42:08.849Z",
-      "created_at": "2026-10-26T16:42:08.849Z"
+      }
     }
   ],
   "review_history": [],
@@ -1682,8 +1701,8 @@
       "id": "06b19e25-eb9f-4231-9d70-14f61e65a952",
       "title": "VNPTIQ bổ sung OpenMetadata",
       "description": "",
-      "priority": "medium",
       "status": "completed",
+      "priority": "medium",
       "dueDate": "2026-10-30",
       "reminderAt": "",
       "reminderNotified": false,
@@ -1697,8 +1716,8 @@
       "id": "0e88503b-4b51-43e0-8382-15fd4e576aa4",
       "title": "EZTAX: Review lại logic xử lý AUTHEN",
       "description": "",
-      "priority": "medium",
       "status": "completed",
+      "priority": "medium",
       "dueDate": "2026-11-02",
       "reminderAt": "",
       "reminderNotified": false,
@@ -1712,8 +1731,8 @@
       "id": "1fabc4c0-1cc3-4bcf-bc27-9981f4616652",
       "title": "Hoàn thành week2 google cloud",
       "description": "",
-      "priority": "medium",
       "status": "completed",
+      "priority": "medium",
       "dueDate": "2026-10-29",
       "reminderAt": "",
       "reminderNotified": false,
@@ -1727,8 +1746,8 @@
       "id": "241bcbf1-3d03-4c82-8156-37359f344408",
       "title": "Xử lý 2 task EZTAX",
       "description": "",
-      "priority": "medium",
       "status": "completed",
+      "priority": "medium",
       "dueDate": "2026-10-20",
       "reminderAt": "",
       "reminderNotified": false,
@@ -1742,8 +1761,8 @@
       "id": "33c00c77-f3d6-42c9-a22d-e657197e94f0",
       "title": "update webhook dùng owner của dashboard thay vì call đến Superset",
       "description": "",
-      "priority": "medium",
       "status": "completed",
+      "priority": "medium",
       "dueDate": "2026-10-30",
       "reminderAt": "",
       "reminderNotified": false,
@@ -1757,8 +1776,8 @@
       "id": "3bb238ba-c0b3-4f8f-8468-60ebcd201018",
       "title": "Sửa các task jira, bổ sung comment trước 4h",
       "description": "",
-      "priority": "medium",
       "status": "completed",
+      "priority": "medium",
       "dueDate": "2026-11-04",
       "reminderAt": "",
       "reminderNotified": false,
@@ -1772,8 +1791,8 @@
       "id": "3dc18d87-56bf-42ca-bb2d-f767fc88733f",
       "title": "https://gsd.eztax.vn/eztax/browse/EZTAX-516/",
       "description": "",
-      "priority": "medium",
       "status": "completed",
+      "priority": "medium",
       "dueDate": "2026-11-20",
       "reminderAt": "",
       "reminderNotified": false,
@@ -1787,8 +1806,8 @@
       "id": "521b8ee7-ac17-445b-aede-364c7c815409",
       "title": "PR000258 - Google Cloud Certified - Professional Data Engineer - English (ENU)",
       "description": "",
-      "priority": "medium",
       "status": "pending",
+      "priority": "medium",
       "dueDate": "2027-01-28",
       "reminderAt": "",
       "reminderNotified": false,
@@ -1801,8 +1820,8 @@
       "id": "5f992dbc-a735-434a-ab20-24ce6246f708",
       "title": "Google Cloud Skills cho 2 accounts",
       "description": "làm cho cả 2 mail edu",
-      "priority": "medium",
       "status": "completed",
+      "priority": "medium",
       "dueDate": "2026-10-15",
       "reminderAt": "",
       "reminderNotified": false,
@@ -1817,8 +1836,8 @@
       "id": "6819b083-ecd1-4867-9e45-9c5dfb9918a1",
       "title": "GENAIIQ 777: vnsocial",
       "description": "",
-      "priority": "medium",
       "status": "completed",
+      "priority": "medium",
       "dueDate": "2026-11-04",
       "reminderAt": "",
       "reminderNotified": false,
@@ -1832,8 +1851,8 @@
       "id": "6e6ac5b2-c542-489d-98e5-aa8c5eaa4b2f",
       "title": "Báo cáo lại VNPTIQ",
       "description": "",
-      "priority": "medium",
       "status": "completed",
+      "priority": "medium",
       "dueDate": "2026-11-04",
       "reminderAt": "",
       "reminderNotified": false,
@@ -1847,8 +1866,8 @@
       "id": "7b11afeb-f5e5-471b-8c27-01129a12afe7",
       "title": "https://gsd.eztax.vn/eztax/browse/EZTAX-506/",
       "description": "",
-      "priority": "medium",
       "status": "completed",
+      "priority": "medium",
       "dueDate": "2026-11-20",
       "reminderAt": "",
       "reminderNotified": false,
@@ -1862,8 +1881,8 @@
       "id": "849878d9-fb26-46da-8e33-aae1c676b2d2",
       "title": "Update logic fiber bao hong model",
       "description": "",
-      "priority": "medium",
       "status": "completed",
+      "priority": "medium",
       "dueDate": "2026-10-16",
       "reminderAt": "",
       "reminderNotified": false,
@@ -1877,8 +1896,8 @@
       "id": "8b331c14-36f5-484e-ae06-596ecd44d5d6",
       "title": "Làm W2 google cloud",
       "description": "",
-      "priority": "medium",
       "status": "completed",
+      "priority": "medium",
       "dueDate": "2026-11-04",
       "reminderAt": "",
       "reminderNotified": false,
@@ -1892,8 +1911,8 @@
       "id": "90da7397-a2de-486f-b3f6-ffa9e7cc82b9",
       "title": "Google Skills Lab mail e Hà",
       "description": "",
-      "priority": "medium",
       "status": "completed",
+      "priority": "medium",
       "dueDate": "2026-10-16",
       "reminderAt": "",
       "reminderNotified": false,
@@ -1907,8 +1926,8 @@
       "id": "9d5f5169-367e-4f07-91a2-78b442c9fa72",
       "title": "Xử lý các task bên eztax",
       "description": "",
-      "priority": "medium",
       "status": "pending",
+      "priority": "medium",
       "dueDate": "2026-12-11",
       "reminderAt": "",
       "reminderNotified": false,
@@ -1921,8 +1940,8 @@
       "id": "a1cacd3d-29a1-4d58-a99e-cbd5a50ec96b",
       "title": "Xử lý ticket Radar",
       "description": "",
-      "priority": "medium",
       "status": "completed",
+      "priority": "medium",
       "dueDate": "2026-11-09",
       "reminderAt": "",
       "reminderNotified": false,
@@ -1936,8 +1955,8 @@
       "id": "a7085620-04d4-4127-b870-7a28a715f2b3",
       "title": "Check transform đã được apply ở cả serving và cả training chưa",
       "description": "",
-      "priority": "medium",
       "status": "completed",
+      "priority": "medium",
       "dueDate": "2026-11-23",
       "reminderAt": "",
       "reminderNotified": false,
@@ -1951,8 +1970,8 @@
       "id": "aef59cbd-eadb-4cd4-9361-a0e8cdafda16",
       "title": "Google Cloud Certified - Professional Machine Learning Engineer - English (ENU)",
       "description": "",
-      "priority": "medium",
       "status": "pending",
+      "priority": "medium",
       "dueDate": "2027-02-19",
       "reminderAt": "",
       "reminderNotified": false,
@@ -1965,8 +1984,8 @@
       "id": "b5fb9c4c-ca45-4b30-9f9f-02e8d705d51a",
       "title": "Viết sáng kiến",
       "description": "",
-      "priority": "medium",
       "status": "completed",
+      "priority": "medium",
       "dueDate": "2026-10-29",
       "reminderAt": "",
       "reminderNotified": false,
@@ -1980,8 +1999,8 @@
       "id": "b9b7a143-3d66-4713-adb2-93f612b060df",
       "title": "https://gsd.eztax.vn/eztax/browse/EZTAX-507/",
       "description": "",
-      "priority": "medium",
       "status": "completed",
+      "priority": "medium",
       "dueDate": "2026-11-20",
       "reminderAt": "",
       "reminderNotified": false,
@@ -1995,8 +2014,8 @@
       "id": "bc7a088d-ee47-4980-acac-57517355a5bc",
       "title": "Ôn thi google cloud data engineer",
       "description": "",
-      "priority": "medium",
       "status": "pending",
+      "priority": "medium",
       "dueDate": "2026-12-11",
       "reminderAt": "",
       "reminderNotified": false,
@@ -2009,8 +2028,8 @@
       "id": "bdbf8141-3de8-4941-bd1b-73f2e1e9fec5",
       "title": "azure machine learning",
       "description": "",
-      "priority": "medium",
       "status": "pending",
+      "priority": "medium",
       "dueDate": "2026-12-11",
       "reminderAt": "",
       "reminderNotified": false,
@@ -2023,8 +2042,8 @@
       "id": "c6a4ee55-566c-42c5-9e67-d9e06fcce978",
       "title": "check lỗi Peasoft",
       "description": "",
-      "priority": "medium",
       "status": "pending",
+      "priority": "medium",
       "dueDate": "2026-12-11",
       "reminderAt": "",
       "reminderNotified": false,
@@ -2037,8 +2056,8 @@
       "id": "cfffc4e5-4b41-4cec-a98b-85b66805b20b",
       "title": "Deep dive Spark, DuckDB, Iceberg",
       "description": "",
-      "priority": "medium",
       "status": "completed",
+      "priority": "medium",
       "dueDate": "2026-12-23",
       "reminderAt": "",
       "reminderNotified": false,
@@ -2052,8 +2071,8 @@
       "id": "d8e31765-fe2d-4c81-8994-95e12c006ffd",
       "title": "Bổ sung unittest cho các model trong DBT",
       "description": "",
-      "priority": "medium",
       "status": "completed",
+      "priority": "medium",
       "dueDate": "2026-10-23",
       "reminderAt": "",
       "reminderNotified": false,
@@ -2067,8 +2086,8 @@
       "id": "d93cff9e-e48f-42ff-a67a-ca748be26b64",
       "title": "meeting với a Nice reverse engineering",
       "description": "",
-      "priority": "medium",
       "status": "completed",
+      "priority": "medium",
       "dueDate": "2026-11-09",
       "reminderAt": "",
       "reminderNotified": false,
@@ -2082,8 +2101,8 @@
       "id": "f1dcc1f3-b77f-4001-9afa-2baecc1fb8de",
       "title": "Xử lý ticket datapal",
       "description": "",
-      "priority": "medium",
       "status": "completed",
+      "priority": "medium",
       "dueDate": "2026-10-27",
       "reminderAt": "",
       "reminderNotified": false,
@@ -2097,8 +2116,8 @@
       "id": "f25f9086-75aa-42b2-83e7-9a266a51d619",
       "title": "Tắt smartir",
       "description": "",
-      "priority": "medium",
       "status": "pending",
+      "priority": "medium",
       "dueDate": "2026-12-11",
       "reminderAt": "",
       "reminderNotified": false,
@@ -2111,8 +2130,8 @@
       "id": "fc159546-a032-4838-8ab5-dee5987dfdf3",
       "title": "Tối ưu model user features outbound v4",
       "description": "",
-      "priority": "medium",
       "status": "completed",
+      "priority": "medium",
       "dueDate": "2026-10-26",
       "reminderAt": "",
       "reminderNotified": false,
@@ -2126,8 +2145,8 @@
       "id": "fde12d04-a69f-444a-af25-76f5809ee080",
       "title": "tạo pipeline trên azure cho iforecast",
       "description": "",
-      "priority": "medium",
       "status": "completed",
+      "priority": "medium",
       "dueDate": "2026-11-04",
       "reminderAt": "",
       "reminderNotified": false,
@@ -2141,8 +2160,8 @@
       "id": "ff7fd300-73a7-4e49-81c2-983b76f210ec",
       "title": "Rà soát các bảng c360 move sang Datalake",
       "description": "",
-      "priority": "medium",
       "status": "completed",
+      "priority": "medium",
       "dueDate": "2026-10-30",
       "reminderAt": "",
       "reminderNotified": false,
