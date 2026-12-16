@@ -1,5 +1,5 @@
 {
-  "export_date": "2026-12-16T16:43:33.095Z",
+  "export_date": "2026-12-16T16:43:37.016Z",
   "words": [
     {
       "id": "05721551-aaba-4e21-9764-7eb7b74af9a0",
@@ -2042,7 +2042,7 @@
       "id": "c6a4ee55-566c-42c5-9e67-d9e06fcce978",
       "title": "check lỗi Peasoft",
       "description": "",
-      "status": "pending",
+      "status": "completed",
       "priority": "medium",
       "dueDate": "2026-12-11",
       "reminderAt": "",
@@ -2050,7 +2050,8 @@
       "tags": [
         "General"
       ],
-      "createdAt": "2026-12-11T01:52:53.923Z"
+      "createdAt": "2026-12-11T01:52:53.923Z",
+      "completedAt": "2026-12-16T16:43:36.986Z"
     },
     {
       "id": "cfffc4e5-4b41-4cec-a98b-85b66805b20b",
