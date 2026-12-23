@@ -1,5 +1,5 @@
 {
-  "export_date": "2026-12-23T01:45:20.867Z",
+  "export_date": "2026-12-23T07:05:19.049Z",
   "words": [
     {
       "id": "05721551-aaba-4e21-9764-7eb7b74af9a0",
@@ -1756,6 +1756,20 @@
       ],
       "createdAt": "2026-10-20T14:18:41.331Z",
       "completedAt": "2026-10-27T14:40:27.275Z"
+    },
+    {
+      "id": "24c62aad-cf36-4759-9717-c75605ef8df5",
+      "title": "Hoàn thành luồng azure pipeline",
+      "description": "",
+      "priority": "medium",
+      "status": "pending",
+      "dueDate": "2026-12-23",
+      "reminderAt": "",
+      "reminderNotified": false,
+      "tags": [
+        "General"
+      ],
+      "createdAt": "2026-12-23T07:05:19.014Z"
     },
     {
       "id": "33c00c77-f3d6-42c9-a22d-e657197e94f0",
