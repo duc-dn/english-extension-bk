@@ -1,5 +1,5 @@
 {
-  "export_date": "2026-12-27T13:30:24.389Z",
+  "export_date": "2026-12-29T01:59:32.750Z",
   "words": [
     {
       "id": "05721551-aaba-4e21-9764-7eb7b74af9a0",
@@ -234,24 +234,23 @@
       "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "44aec442-3901-4f3c-a9b5-c57e80746c01",
       "word": "constitution",
       "phonetic": "/ˌkɒnstɪˈtjuːʃn/",
-      "partOfSpeech": "noun",
       "meaning": "hiến pháp; thể chất",
-      "description": "[noun] a body of fundamental principles or established precedents according to which a state or other organization is acknowledged to be governed; the general physical condition or health of a person's body",
       "example": "The country's constitution guarantees freedom of speech.",
       "tags": [
         "noun"
       ],
-      "contextSentence": "The country's constitution guarantees freedom of speech.",
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "id": "44aec442-3901-4f3c-a9b5-c57e80746c01",
+      "created_at": "2026-12-27T13:30:24.358Z",
       "review_level": 0,
       "next_review": "2026-12-27T13:30:24.358Z",
-      "created_at": "2026-12-27T13:30:24.358Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "[noun] a body of fundamental principles or established precedents according to which a state or other organization is acknowledged to be governed; the general physical condition or health of a person's body",
+      "contextSentence": "The country's constitution guarantees freedom of speech.",
+      "sourceUrl": "",
+      "sourceTitle": ""
     },
     {
       "id": "469e5175-1b0b-4994-8dd3-dba56803ee86",
@@ -1974,6 +1973,20 @@
       ],
       "createdAt": "2026-10-16T01:48:15.687Z",
       "completedAt": "2026-10-16T08:54:12.884Z"
+    },
+    {
+      "id": "97002d3e-184d-4452-a777-180515a7e328",
+      "title": "Hoàn thành EZTAX-617",
+      "description": "",
+      "priority": "medium",
+      "status": "pending",
+      "dueDate": "2026-12-29",
+      "reminderAt": "",
+      "reminderNotified": false,
+      "tags": [
+        "General"
+      ],
+      "createdAt": "2026-12-29T01:59:32.664Z"
     },
     {
       "id": "a1cacd3d-29a1-4d58-a99e-cbd5a50ec96b",
