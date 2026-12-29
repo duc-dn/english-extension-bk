@@ -1,5 +1,5 @@
 {
-  "export_date": "2026-12-29T02:05:31.963Z",
+  "export_date": "2026-12-29T02:41:28.342Z",
   "words": [
     {
       "id": "05721551-aaba-4e21-9764-7eb7b74af9a0",
@@ -1960,6 +1960,20 @@
       "completedAt": "2026-11-09T07:47:19.952Z"
     },
     {
+      "id": "8ea9f12c-189c-4d7e-94b4-b1f8443a03ec",
+      "title": "Đăng ký Claude test",
+      "description": "",
+      "priority": "medium",
+      "status": "pending",
+      "dueDate": "2026-12-29",
+      "reminderAt": "",
+      "reminderNotified": false,
+      "tags": [
+        "General"
+      ],
+      "createdAt": "2026-12-29T02:41:28.304Z"
+    },
+    {
       "id": "90da7397-a2de-486f-b3f6-ffa9e7cc82b9",
       "title": "Google Skills Lab mail e Hà",
       "description": "",
@@ -1992,8 +2006,8 @@
       "id": "9e14ba31-860b-414e-989f-257d93134f52",
       "title": "GENAIIQ-1000",
       "description": "",
-      "priority": "medium",
       "status": "pending",
+      "priority": "medium",
       "dueDate": "2026-12-29",
       "reminderAt": "",
       "reminderNotified": false,
