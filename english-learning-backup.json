@@ -1,5 +1,5 @@
 {
-  "export_date": "2026-12-29T02:05:23.278Z",
+  "export_date": "2026-12-29T02:05:31.963Z",
   "words": [
     {
       "id": "05721551-aaba-4e21-9764-7eb7b74af9a0",
@@ -1987,6 +1987,20 @@
         "General"
       ],
       "createdAt": "2026-12-29T01:59:32.664Z"
+    },
+    {
+      "id": "9e14ba31-860b-414e-989f-257d93134f52",
+      "title": "GENAIIQ-1000",
+      "description": "",
+      "priority": "medium",
+      "status": "pending",
+      "dueDate": "2026-12-29",
+      "reminderAt": "",
+      "reminderNotified": false,
+      "tags": [
+        "General"
+      ],
+      "createdAt": "2026-12-29T02:05:31.939Z"
     },
     {
       "id": "a1cacd3d-29a1-4d58-a99e-cbd5a50ec96b",
