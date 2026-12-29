@@ -1,5 +1,5 @@
 {
-  "export_date": "2026-12-29T02:41:28.342Z",
+  "export_date": "2026-12-29T02:49:20.557Z",
   "words": [
     {
       "id": "05721551-aaba-4e21-9764-7eb7b74af9a0",
@@ -1963,8 +1963,8 @@
       "id": "8ea9f12c-189c-4d7e-94b4-b1f8443a03ec",
       "title": "Đăng ký Claude test",
       "description": "",
-      "priority": "medium",
       "status": "pending",
+      "priority": "medium",
       "dueDate": "2026-12-29",
       "reminderAt": "",
       "reminderNotified": false,
@@ -1987,20 +1987,6 @@
       ],
       "createdAt": "2026-10-16T01:48:15.687Z",
       "completedAt": "2026-10-16T08:54:12.884Z"
-    },
-    {
-      "id": "97002d3e-184d-4452-a777-180515a7e328",
-      "title": "Hoàn thành EZTAX-617",
-      "description": "",
-      "status": "pending",
-      "priority": "medium",
-      "dueDate": "2026-12-29",
-      "reminderAt": "",
-      "reminderNotified": false,
-      "tags": [
-        "General"
-      ],
-      "createdAt": "2026-12-29T01:59:32.664Z"
     },
     {
       "id": "9e14ba31-860b-414e-989f-257d93134f52",
