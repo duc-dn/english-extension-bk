@@ -1,5 +1,5 @@
 {
-  "export_date": "2026-12-29T02:05:14.483Z",
+  "export_date": "2026-12-29T02:05:23.278Z",
   "words": [
     {
       "id": "05721551-aaba-4e21-9764-7eb7b74af9a0",
@@ -1764,20 +1764,6 @@
       ],
       "createdAt": "2026-11-02T02:20:04.073Z",
       "completedAt": "2026-12-04T10:50:43.348Z"
-    },
-    {
-      "id": "1d2d1c52-2c18-458a-b0b0-a001b74a41d7",
-      "title": "https://one-ai.vnpt.vn/projects/GENAIIQ/issues/GENAIIQ-1000",
-      "description": "",
-      "priority": "medium",
-      "status": "pending",
-      "dueDate": "2026-12-29",
-      "reminderAt": "",
-      "reminderNotified": false,
-      "tags": [
-        "General"
-      ],
-      "createdAt": "2026-12-29T02:05:14.448Z"
     },
     {
       "id": "1fabc4c0-1cc3-4bcf-bc27-9981f4616652",
