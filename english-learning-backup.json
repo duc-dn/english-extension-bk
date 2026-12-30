@@ -1,5 +1,5 @@
 {
-  "export_date": "2026-12-29T02:49:20.557Z",
+  "export_date": "2026-12-30T17:15:45.737Z",
   "words": [
     {
       "id": "05721551-aaba-4e21-9764-7eb7b74af9a0",
@@ -59,6 +59,26 @@
       "contextSentence": "You need to keep in mind that your organization is very cost-sensitive, so you'd like to continue using Dataproc on preemptibles (with 2 non-preemptible workers only) for this workload.",
       "sourceUrl": "http://127.0.0.1:5500/GCP-PDE/GCP-PDE_Quiz_App.html",
       "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
+    },
+    {
+      "word": "acceptance criteria",
+      "phonetic": "/əkˈsɛptəns kraɪˈtɪəriə/",
+      "partOfSpeech": "noun",
+      "meaning": "tiêu chí nghiệm thu",
+      "description": "[noun] A set of predefined requirements that must be met in order to mark a user story or project deliverable as complete.",
+      "example": "The product owner defined clear acceptance criteria for the new login feature.",
+      "tags": [
+        "noun"
+      ],
+      "contextSentence": "The product owner defined clear acceptance criteria for the new login feature.",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "id": "14a72f8a-de9e-4959-86a2-90dd89117ffb",
+      "review_level": 0,
+      "next_review": "2026-12-30T17:15:45.705Z",
+      "created_at": "2026-12-30T17:15:45.705Z",
+      "wrong_count": 0,
+      "status": "new"
     },
     {
       "id": "1591a115-5e52-4ba0-93d5-e2d415107d77",
