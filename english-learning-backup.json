@@ -1,5 +1,5 @@
 {
-  "export_date": "2026-12-30T17:15:45.737Z",
+  "export_date": "2026-12-31T02:22:38.808Z",
   "words": [
     {
       "id": "05721551-aaba-4e21-9764-7eb7b74af9a0",
@@ -61,24 +61,23 @@
       "sourceTitle": "Google Cloud Professional Data Engineer - 308 Câu Hỏi Luyện Thi"
     },
     {
+      "id": "14a72f8a-de9e-4959-86a2-90dd89117ffb",
       "word": "acceptance criteria",
       "phonetic": "/əkˈsɛptəns kraɪˈtɪəriə/",
-      "partOfSpeech": "noun",
       "meaning": "tiêu chí nghiệm thu",
-      "description": "[noun] A set of predefined requirements that must be met in order to mark a user story or project deliverable as complete.",
       "example": "The product owner defined clear acceptance criteria for the new login feature.",
       "tags": [
         "noun"
       ],
-      "contextSentence": "The product owner defined clear acceptance criteria for the new login feature.",
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "id": "14a72f8a-de9e-4959-86a2-90dd89117ffb",
+      "created_at": "2026-12-30T17:15:45.705Z",
       "review_level": 0,
       "next_review": "2026-12-30T17:15:45.705Z",
-      "created_at": "2026-12-30T17:15:45.705Z",
       "wrong_count": 0,
-      "status": "new"
+      "status": "new",
+      "description": "[noun] A set of predefined requirements that must be met in order to mark a user story or project deliverable as complete.",
+      "contextSentence": "The product owner defined clear acceptance criteria for the new login feature.",
+      "sourceUrl": "",
+      "sourceTitle": ""
     },
     {
       "id": "1591a115-5e52-4ba0-93d5-e2d415107d77",
@@ -1983,7 +1982,7 @@
       "id": "8ea9f12c-189c-4d7e-94b4-b1f8443a03ec",
       "title": "Đăng ký Claude test",
       "description": "",
-      "status": "pending",
+      "status": "completed",
       "priority": "medium",
       "dueDate": "2026-12-29",
       "reminderAt": "",
@@ -1991,7 +1990,8 @@
       "tags": [
         "General"
       ],
-      "createdAt": "2026-12-29T02:41:28.304Z"
+      "createdAt": "2026-12-29T02:41:28.304Z",
+      "completedAt": "2026-12-31T02:22:38.715Z"
     },
     {
       "id": "90da7397-a2de-486f-b3f6-ffa9e7cc82b9",
